@@ -128,7 +128,7 @@ The library and the AI connector are free for everyone and have no ads. Gifts pa
 
 ## Credits
 
-- **Christian Classics Ethereal Library.** Many of the texts come from [CCEL](https://ccel.org) at Calvin University. CCEL prepared the electronic editions and asks that its files not be sold. The books here are free to everyone and are never sold.
+- **Christian Classics Ethereal Library.** Many of the texts come from [CCEL](https://ccel.org) at Calvin University. CCEL prepared the electronic editions and asks that its files not be sold. The books are free for anyone to read. Apps and paid services need a written license from us, and the Christian Classics Ethereal Library's books are never part of one.
 - **Other sources.** The Text Creation Partnership (EEBO-TCP, Evans-TCP and ECCO-TCP), the Internet Archive, Project Gutenberg and Standard Ebooks. Every book's file names the page it came from.
 - **Greek and Latin texts.** The Greek and Latin texts of the Church Fathers and Philo come from the [Open Greek and Latin Project](https://github.com/OpenGreekAndLatin) at the University of Leipzig ([First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) and [csel-dev](https://github.com/OpenGreekAndLatin/csel-dev)). So does Yonge's English translation of Philo. They are licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The library converted them from the project's TEI XML to Markdown and shares its copies under the same license.
 
