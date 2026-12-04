@@ -41,7 +41,7 @@ Free for anyone. No invitation needed. Add this address to your AI app. When it 
 https://mcp.christianopenlibrary.org/mcp
 ```
 
-- **Claude:** Settings → Connectors → **Add custom connector**, paste the address, then **Connect**.
+- **Claude:** open the library's page in [Claude's connector directory](https://claude.ai/directory/connectors/christian-open-library) and choose **Connect**. Or go to Settings → Connectors (Customize → Connectors on a computer) → **Add custom connector**, paste the address, then **Connect**.
 - **ChatGPT** (paid plans): Settings → Apps & Connectors → turn on Developer mode → **Create**, paste the address, choose OAuth.
 - **Gemini:** Settings → Connected Apps → **Add a custom app**, paste the address.
 - **Grok:** grok.com/connectors → **New Connector** → **Custom**, paste the address.
