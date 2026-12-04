@@ -72,9 +72,11 @@ The books themselves are shared by invitation. **[Request access](https://github
 - Anything paid without a written license from us. That means anything sold or with subscriptions, paid upgrades, ads or sponsorship. Quoting is the exception (see above).
 - AI training or datasets for any purpose, your own included. No license covers this.
 - Copies of the collection: mirrors, public uploads and shared drives. Don't pass on your download or sign-in. Each person needs their own, in a church or class too.
-- The AI connector behind anything else, like another app, website, bot or service. Or using it to copy texts out in bulk.
+- The AI connector behind anything else, like another app, website, bot or service. A free church tool can ask us for a key instead (below). Never use either to copy texts out in bulk.
 
 ⛔ **Never:** documents used by permission. A few present-day church documents are in the AI connector by their owners' permission. They are not in the downloads. Quote only what you need and credit the church body. Never copy or share one whole.
+
+**A free tool for your church?** If your church is building a free tool of its own, like a sermon-preparation helper for its pastors, write to hello@christianopenlibrary.org. We can give it a key. With a key, your tool's server can search the library and check quotations. It gets short passages with their sources, never whole books and never the documents used by permission. Each key has a daily limit, and our email with the key is your written permission. A tool that is sold or open to the public needs a written license. [How a key works](https://github.com/Christian-open-library/Connector/blob/main/docs/keys.md).
 
 **Need more? Use the originals.** They are free at their own sources. Every file names where it was copied from. That might be EEBO-TCP, the Christian Classics Ethereal Library, Internet Archive or Project Gutenberg. Use them there on those sites' own terms.
 
