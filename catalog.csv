@@ -322,15 +322,15 @@ Anonymous,"Biography of London Ferrill, Pastor of the First Baptist Church of Co
 Anonymous,"Breviarius de Hierosolyma (Latin, CSEL)",1898,book,,ChurchFathers/Anonymous
 Anonymous,"Chronicle of Edessa (Syriac, Guidi 1902)",1902,book,,ChurchFathers/Anonymous
 Anonymous,Chronicon Paschale (Greek),1832,book,4,ChurchFathers/Anonymous
-Anonymous,"Chronicon Pseudo-Dionysianum vulgo dictum, Part 1 (Syriac, Chabot 1927)",,book,3,ChurchFathers/Anonymous
+Anonymous,"Chronicon Pseudo-Dionysianum vulgo dictum, Part 1 (Syriac, Chabot 1927)",1927,book,3,ChurchFathers/Anonymous
 Anonymous,Constitutions of the Holy Apostles,1885,book,2,ChurchFathers/Anonymous
-Anonymous,Daily Light on the Daily Path,,book,2,CCEL_Library/Authors/Anonymous
+Anonymous,Daily Light on the Daily Path,1875,book,2,CCEL_Library/Authors/Anonymous
 Anonymous,Didache XII Apostolorum (Greek),1912,book,,ChurchFathers/Anonymous
 Anonymous,Early Liturgies,1885,book,,ChurchFathers/Anonymous
 Anonymous,"Epigramma Paulini (Latin, CSEL)",1888,book,,ChurchFathers/Anonymous
 Anonymous,"Epitaphium Ennodii (Latin, CSEL)",1882,book,,ChurchFathers/Anonymous
 Anonymous,"Itinerarium Burdigalense (Itinerarium Hierosolymitanum) (Latin, CSEL)",1898,book,,ChurchFathers/Anonymous
-Anonymous,"Letters to and from Papa bar Aggai (Syriac, from manuscript)",,book,,ChurchFathers/Anonymous
+Anonymous,"Letters to and from Papa bar Aggai (Syriac, from manuscript)",300,book,,ChurchFathers/Anonymous
 Anonymous,Martyrium Polycarpi (Greek),1917,book,,ChurchFathers/Anonymous
 Anonymous,"Memoir of T. D. Harford-Battersby, Together with Some Account of the Keswick Convention",1890,book,,ArchiveLibrary/Authors/Anonymous
 Anonymous,Memoirs of Edessa and Other Ancient Syriac Documents,1885,book,,ChurchFathers/Anonymous
@@ -346,7 +346,7 @@ Anonymous,Remains of the Second and Third Centuries,1885,book,,ChurchFathers/Ano
 Anonymous,Samuel Joseph May,1871,book,,DocSouth
 Anonymous,"Seniores Alexandrini, Fragmenta (Greek)",1884,book,,ChurchFathers/Anonymous
 Anonymous,"Seniores apud Irenaeum, Reliquiae plurium anonymorum (Greek)",1846,book,,ChurchFathers/Anonymous
-Anonymous,"Short texts (Syriac, from manuscripts)",,book,,ChurchFathers/Anonymous
+Anonymous,"Short texts (Syriac, from manuscripts)",500,book,,ChurchFathers/Anonymous
 Anonymous,Testamentum Abrahae (recensio A) (Greek),1892,book,,ChurchFathers/Anonymous
 Anonymous,Testamentum Abrahae (recensio B) (Greek),1892,book,,ChurchFathers/Anonymous
 Anonymous,The Acts of Xanthippe and Polyxena,1885,book,,ChurchFathers/Anonymous
@@ -398,7 +398,7 @@ Ignatius of Antioch,Epistulae interpolatae et epistulae suppositiciae (recensio 
 Ignatius of Antioch,Epistulae vii genuinae (Greek),1912,book,,ChurchFathers/Ignatius of Antioch
 Ignatius of Antioch,Ignatius' Creed,110,creed,,Creeds
 Ignatius of Antioch,The Epistles of Ignatius,1886,book,,ChurchFathers/Ignatius of Antioch
-Isaac of Antioch,"On the End Times (Syriac, from manuscript)",,book,,ChurchFathers/Isaac of Antioch
+Isaac of Antioch,"On the End Times (Syriac, from manuscript)",400,book,,ChurchFathers/Isaac of Antioch
 Severus of Antioch,"The Sixth Book of the Select Letters of Severus, Volume 2, Translation, Part 1 (Brooks 1903)",1903,book,,ChurchFathers/Severus of Antioch
 Severus of Antioch,"The Sixth Book of the Select Letters of Severus, Volume 2, Translation, Part 2 (Brooks 1904)",1904,book,,ChurchFathers/Severus of Antioch
 Theophilus of Antioch,Ad Autolycum (Greek),1861,book,,ChurchFathers/Theophilus of Antioch
@@ -633,7 +633,7 @@ Augustine,Ten Homilies on the First Epistle of John,1886,commentary,,ChurchFathe
 Augustine,The City of God,1871,book,3,PublicDomainLibrary
 Augustine,"The City of God, Volume II",1871,book,3,PublicDomainLibrary/Authors/Augustine
 Augustine,The Confessions,1886,book,2,ChurchFathers/Augustine
-Augustine,The Confessions of St. Augustine,,book,,PublicDomainLibrary
+Augustine,The Confessions of St. Augustine,1838,book,,PublicDomainLibrary
 Augustine,The Harmony of the Gospels,1886,book,2,ChurchFathers/Augustine
 Augustine,Tractates on the Gospel of John,1886,commentary,4,ChurchFathers/Augustine
 Augustine,Writings Against the Donatists,1890,book,3,ChurchFathers/Augustine
@@ -717,7 +717,7 @@ Robert Barclay,An Apology for the True Christian Divinity,1678,book,3,PublicDoma
 Robert Barclay,"The Anarchy of the Ranters and Other Libertines, the Hierarchy of the Romanists",1676,book,,EEBO-TCP/Robert Barclay
 Robert Barclay,"Truth Triumphant Through the Spiritual Warfare, Christian Labours",1692,book,6,EEBO-TCP/Robert Barclay
 Robert Barclay (of Reigate),The Inner Life of the Religious Societies of the Commonwealth,1877,book,3,ArchiveLibrary/Authors/Robert Barclay (of Reigate)
-Barlaha,"Letters (Syriac, from manuscript)",,book,,ChurchFathers/Barlaha
+Barlaha,"Letters (Syriac, from manuscript)",500,book,,ChurchFathers/Barlaha
 Barnabas,Barnabae epistula (Greek),1912,book,,ChurchFathers/Barnabas
 Barnabas,The Epistle of Barnabas,1886,book,,ChurchFathers/Barnabas
 Albert Barnes,Barnes' New Testament Notes,1832,book,26,CCEL_Library/Authors/Albert Barnes
@@ -817,7 +817,7 @@ Richard Baxter,"Cain and Abel Malignity That Is, Enmity to Serious Godliness",16
 Richard Baxter,Call to the Unconverted to Turn and Live,1795,book,,CCEL_Library
 Richard Baxter,Catholick Communion Defended Against Both Extreams,1684,book,2,EEBO-TCP/Richard Baxter
 Richard Baxter,Catholick Vnity,1660,book,,EEBO-TCP/Richard Baxter
-Richard Baxter,Causes and Danger of Slighting Christ and His Gospel.,,book,,CCEL_Library
+Richard Baxter,Causes and Danger of Slighting Christ and His Gospel.,1763,book,,CCEL_Library
 Richard Baxter,Certain Disputations of Right to Sacraments,1658,book,3,EEBO-TCP/Richard Baxter
 Richard Baxter,Church Concord Containing I. a Disswasive from Unnecessary Division,1691,book,,EEBO-TCP/Richard Baxter
 Richard Baxter,Church-history of the Government of Bishops and Their Councils Abbreviated,1680,book,3,EEBO-TCP/Richard Baxter
@@ -1085,7 +1085,7 @@ Thomas Blake,Eben-ezer,1666,book,,EEBO-TCP/Thomas Blake
 Thomas Blake,Living Truths in Dying Times,1665,book,,EEBO-TCP/Thomas Blake
 Thomas Blake,The Covenant Sealed,1655,book,4,EEBO-TCP/Thomas Blake
 Thomas Blake,Vindiciæ Foederis,1658,book,3,EEBO-TCP/Thomas Blake
-William Blake,Poems of William Blake,,book,,PublicDomainLibrary
+William Blake,Poems of William Blake,1794,book,,PublicDomainLibrary
 William Blake,The Marriage of Heaven and Hell,1790,book,,PublicDomainLibrary
 Henry Bleby,Josiah The Maimed Fugitive. A True Tale,1873,book,,DocSouth
 Albert Taylor Bledsoe,"A Theodicy, or, Vindication of the Divine Glory",1853,book,2,PublicDomainLibrary/Authors/Albert Taylor Bledsoe
@@ -1146,7 +1146,7 @@ Horatius Bonar,"Earth's Morning; or, Thoughts on Genesis",1875,commentary,2,Arch
 Horatius Bonar,Family Sermons,1863,book,2,ArchiveLibrary/Authors/Horatius Bonar
 Horatius Bonar,"Follow the Lamb; or, Counsels to Converts",1874,book,,ArchiveLibrary/Authors/Horatius Bonar
 Horatius Bonar,God's Way of Holiness,1886,book,,ArchiveLibrary
-Horatius Bonar,Gods Way of Peace,,book,,CCEL_Library
+Horatius Bonar,Gods Way of Peace,1861,book,,CCEL_Library
 Horatius Bonar,Hymns of Faith and Hope,1857,book,,ArchiveLibrary
 Horatius Bonar,Hymns of the Nativity and Other Pieces,1879,book,,ArchiveLibrary/Authors/Horatius Bonar
 Horatius Bonar,Kelso Tracts,1846,book,,ArchiveLibrary/Authors/Horatius Bonar
@@ -1202,7 +1202,7 @@ Charles Octavius Boothe,The Cyclopedia of the Colored Baptists of Alabama,1895,b
 Charles Octavius Boothe,The Cyclopedia of the Colored Baptists of Alabama Their Leaders and Their Work,1895,book,,DocSouth
 Bernard Bosanquet,The Philosophical Theory of the State,1899,book,,PublicDomainLibrary/Authors/Bernard Bosanquet
 Jacques-Bénigne Bossuet,"A Conference on the Authority of the Church, with John Claude (Murphy 1842)",1842,book,,ArchiveLibrary/Authors/Jacques-Bénigne Bossuet
-Jacques-Bénigne Bossuet,An Exposition of the Doctrine of the Catholic Church in Matters of Controversy (Tracts on Catholic Unity),,book,,ArchiveLibrary/Authors/Jacques-Bénigne Bossuet
+Jacques-Bénigne Bossuet,An Exposition of the Doctrine of the Catholic Church in Matters of Controversy (Tracts on Catholic Unity),1845,book,,ArchiveLibrary/Authors/Jacques-Bénigne Bossuet
 Jacques-Bénigne Bossuet,Devotion to the Blessed Virgin (tr. F. M. Capes),1899,book,,ArchiveLibrary/Authors/Jacques-Bénigne Bossuet
 Jacques-Bénigne Bossuet,"History of the Variations of the Protestant Churches, Volume 1 (Sadlier 1845)",1845,book,2,ArchiveLibrary/Authors/Jacques-Bénigne Bossuet
 Jacques-Bénigne Bossuet,"History of the Variations of the Protestant Churches, Volume 2 (Sadlier 1845)",1845,book,2,ArchiveLibrary/Authors/Jacques-Bénigne Bossuet
@@ -1237,7 +1237,7 @@ James Boswell,"Life of Johnson, Volume 6",1887,book,3,PublicDomainLibrary/Author
 T. P. Boultbee,"An Introduction to the Theology of the Church of England, in an Exposition of the Thirty-nine Articles",1871,book,,ArchiveLibrary/Authors/T. P. Boultbee
 E. M. Bounds,Essentials of Prayer,1925,book,,CCEL_Library
 E. M. Bounds,Necessity of Prayer,1929,book,,CCEL_Library
-E. M. Bounds,Power Through Prayer,,book,,CCEL_Library
+E. M. Bounds,Power Through Prayer,1907,book,,CCEL_Library
 E. M. Bounds,Prayer and Praying Men,1921,book,,CCEL_Library
 E. M. Bounds,Purpose in Prayer,1920,book,,CCEL_Library
 E. M. Bounds,Reality of Prayer,1924,book,,CCEL_Library
@@ -1245,8 +1245,8 @@ E. M. Bounds,"Satan - His Personality, Power and Overthrow",1922,book,,ArchiveLi
 E. M. Bounds,The Ineffable Glory,1921,book,,ArchiveLibrary/Authors/E. M. Bounds
 E. M. Bounds,The Preacher and Prayer,1907,book,,ArchiveLibrary/Authors/E. M. Bounds
 E. M. Bounds,The Resurrection,1907,book,,ArchiveLibrary/Authors/E. M. Bounds
-E. M. Bounds,Weapon of Prayer,,book,,CCEL_Library
-Edward McKendree Bounds,Power Through Prayer,,book,,PublicDomainLibrary
+E. M. Bounds,Weapon of Prayer,1931,book,,CCEL_Library
+Edward McKendree Bounds,Power Through Prayer,1907,book,,PublicDomainLibrary
 George Bourne,"A Condensed Anti-slavery Bible Argument, by a Citizen of Virginia",1845,book,,DocSouth
 Felix Bovet,"The Banished Count, or the Life of Nicholas Louis Zinzendorf",1865,book,,ArchiveLibrary/Authors/Felix Bovet
 Elias Bowen,History of the Origin of the Free Methodist Church,1871,book,2,ArchiveLibrary/Authors/Elias Bowen
@@ -1295,7 +1295,7 @@ Thieleman J. van Braght,Martyrs Mirror,1886,book,11,CCEL_Library/Authors/Thielem
 Isabella M. Braikenridge,"Some Memorials of Renée of France, Duchess of Ferrara",1859,book,,ArchiveLibrary/Authors/Isabella M. Braikenridge
 David Brainerd,An Account of the Life of the Late Reverend Mr. David Brainerd,1749,book,2,EEBO-TCP/David Brainerd
 David Brainerd,Mirabilia Dei Inter Indicos,1746,book,,EEBO-TCP/David Brainerd
-David Brainerd,"The Life of Rev. David Brainerd, Chiefly Extracted from His Diary",,book,2,PublicDomainLibrary
+David Brainerd,"The Life of Rev. David Brainerd, Chiefly Extracted from His Diary",1833,book,2,PublicDomainLibrary
 William C. Braithwaite,The Beginnings of Quakerism,1912,book,3,ArchiveLibrary/Authors/William C. Braithwaite
 William C. Braithwaite,The Second Period of Quakerism,1919,book,3,ArchiveLibrary/Authors/William C. Braithwaite
 John Bramhall,"The Works of John Bramhall, Vol. 1",1842,book,2,ArchiveLibrary/Authors/John Bramhall
@@ -1516,7 +1516,7 @@ John Bunyan,A Few Sighs from Hell,1658,book,,EEBO-TCP/John Bunyan
 John Bunyan,"A Holy Life, the Beauty of Christianity",1684,book,,EEBO-TCP/John Bunyan
 John Bunyan,A Treatise of the Fear of God,1679,book,,EEBO-TCP/John Bunyan
 John Bunyan,"A Vindication of the Book Called, Some Gospel-truths Opened",1657,book,,EEBO-TCP/John Bunyan
-John Bunyan,An Exhortation to Peace and Unity,,book,,PublicDomainLibrary
+John Bunyan,An Exhortation to Peace and Unity,1845,book,,PublicDomainLibrary
 John Bunyan,Christian Behaviour,1663,book,,EEBO-TCP/John Bunyan
 John Bunyan,Come & Welcome to Jesus Christ,1678,book,,EEBO-TCP/John Bunyan
 John Bunyan,Come and Welcome to Jesus Christ,1728,book,,EEBO-TCP/John Bunyan
@@ -1529,7 +1529,7 @@ John Bunyan,"I Will Pray with the Spirit, and I Will Pray with the Understanding
 John Bunyan,Instruction for the Ignorant,1675,book,,EEBO-TCP/John Bunyan
 John Bunyan,Life and Death of Mr Badman,1905,book,,CCEL_Library
 John Bunyan,Light for Them That Sit in Darkness,1675,book,,EEBO-TCP/John Bunyan
-John Bunyan,Miscellaneous Pieces,,book,,CCEL_Library
+John Bunyan,Miscellaneous Pieces,1845,book,,CCEL_Library
 John Bunyan,One Thing Is Needful,1683,book,,EEBO-TCP/John Bunyan
 John Bunyan,Pilgrims Progress,1678,book,2,CCEL_Library
 John Bunyan,Questions About the Nature and Perpetunity of the Seventh-day Sabbath and Proof,1685,book,,EEBO-TCP/John Bunyan
@@ -1557,9 +1557,9 @@ John Bunyan,The Resurrection of the Dead and Eternall Judgement,1665,book,,EEBO-
 John Bunyan,The Second Part of The Pilgrims Progress from This Present World of Wickedness,1683,book,,EEBO-TCP/John Bunyan
 John Bunyan,The Strait Gate,1676,book,,EEBO-TCP/John Bunyan
 John Bunyan,The Water of Life,1688,book,,EEBO-TCP/John Bunyan
-John Bunyan,"Works of John Bunyan, Volume 01",,book,9,PublicDomainLibrary
-John Bunyan,"Works of John Bunyan, Volume 02",,book,7,PublicDomainLibrary
-John Bunyan,"Works of John Bunyan, Volume 03",,book,6,PublicDomainLibrary
+John Bunyan,"Works of John Bunyan, Volume 01",1855,book,9,PublicDomainLibrary
+John Bunyan,"Works of John Bunyan, Volume 02",1855,book,7,PublicDomainLibrary
+John Bunyan,"Works of John Bunyan, Volume 03",1855,book,6,PublicDomainLibrary
 Cornelius Burges,A Case Concerning the Buying of Bishops Lands,1659,book,,EEBO-TCP/Cornelius Burges
 Cornelius Burges,A Chaine of Graces Drawne Out at Length for Reformation of Manners,1622,book,,EEBO-TCP/Cornelius Burges
 Cornelius Burges,A New Discouery of Personal Tithes,1625,book,,EEBO-TCP/Cornelius Burges
@@ -2061,12 +2061,12 @@ Thomas Charles,"Two Letters, Giving an Account of a Revival of Religion in Wales
 Stephen Charnock,A Discourse of Divine Providence I. In General,1684,book,,EEBO-TCP/Stephen Charnock
 Stephen Charnock,A Supplement to the Several Discourses upon Various Divine Subjects,1683,book,2,EEBO-TCP/Stephen Charnock
 Stephen Charnock,"A Treatise of Divine Providence I. In General, II. In Particular",1680,book,,EEBO-TCP/Stephen Charnock
-Stephen Charnock,Discourse of Gods being the Author of Reconciliation,,book,2,CCEL_Library
-Stephen Charnock,Discourse of the Efficient of Regeneration,,book,,CCEL_Library
-Stephen Charnock,Discourse of the Nature of Regeneneration,,book,,CCEL_Library
-Stephen Charnock,"Discourse of the Word, the Instrument of Regeneration",,book,,CCEL_Library
-Stephen Charnock,Discourse on the Cleansing Virtue of Christ’s Blood,,book,,CCEL_Library
-Stephen Charnock,Necessity of Regeneration,,book,,CCEL_Library
+Stephen Charnock,Discourse of Gods being the Author of Reconciliation,1864,book,2,CCEL_Library
+Stephen Charnock,Discourse of the Efficient of Regeneration,1864,book,,CCEL_Library
+Stephen Charnock,Discourse of the Nature of Regeneneration,1864,book,,CCEL_Library
+Stephen Charnock,"Discourse of the Word, the Instrument of Regeneration",1864,book,,CCEL_Library
+Stephen Charnock,Discourse on the Cleansing Virtue of Christ’s Blood,1864,book,,CCEL_Library
+Stephen Charnock,Necessity of Regeneration,1864,book,,CCEL_Library
 Stephen Charnock,"The Complete Works of Stephen Charnock (Nichol's Series, 1864–66), Vol. 1",1864,book,4,ArchiveLibrary/Authors/Stephen Charnock
 Stephen Charnock,"The Complete Works of Stephen Charnock (Nichol's Series, 1864–66), Vol. 2",1864,book,4,ArchiveLibrary/Authors/Stephen Charnock
 Stephen Charnock,"The Complete Works of Stephen Charnock (Nichol's Series, 1864–66), Vol. 3",1864,book,4,ArchiveLibrary/Authors/Stephen Charnock
@@ -2358,7 +2358,7 @@ Bernard of Clairvaux,"Life and Works of Saint Bernard, Volume 1 (Letters), tr. S
 Bernard of Clairvaux,"Life and Works of Saint Bernard, Volume 2 (Letters), tr. Samuel J. Eales (1889)",1889,book,2,ArchiveLibrary/Authors/Bernard of Clairvaux
 Bernard of Clairvaux,"Life and Works of Saint Bernard, Volume 3 (Letters and Sermons), tr. Samuel J. Eales (1893)",1893,book,2,ArchiveLibrary/Authors/Bernard of Clairvaux
 Bernard of Clairvaux,"On Consideration, tr. George Lewis (1908)",1908,book,,ArchiveLibrary/Authors/Bernard of Clairvaux
-Bernard of Clairvaux,On Loving God,,book,,CCEL_Library/Authors/Bernard of Clairvaux
+Bernard of Clairvaux,On Loving God,1909,book,,CCEL_Library/Authors/Bernard of Clairvaux
 Bernard of Clairvaux,St. Bernard of Clairvaux's Life of St. Malachy of Armagh,1920,book,,CCEL_Library/Authors/Bernard of Clairvaux
 Adam Clarke,Christian Theology,1835,book,2,ArchiveLibrary/Authors/Adam Clarke
 Adam Clarke,Commentary on the Bible - 1 Chronicles,1843,commentary,,ArchiveLibrary/Clarke Commentary on the Bible
@@ -2427,7 +2427,7 @@ Adam Clarke,Commentary on the Bible - Song of Solomon,1843,commentary,,ArchiveLi
 Adam Clarke,Commentary on the Bible - Titus,1837,commentary,,ArchiveLibrary/Clarke Commentary on the Bible
 Adam Clarke,Commentary on the Bible - Zechariah,1846,commentary,,ArchiveLibrary/Clarke Commentary on the Bible
 Adam Clarke,Commentary on the Bible - Zephaniah,1846,commentary,,ArchiveLibrary/Clarke Commentary on the Bible
-Adam Clarke,Entire Sanctification,,book,,CCEL_Library/Authors/Adam Clarke
+Adam Clarke,Entire Sanctification,1882,book,,CCEL_Library/Authors/Adam Clarke
 Adam Clarke,Memoirs of the Wesley Family,1824,book,3,ArchiveLibrary/Authors/Adam Clarke
 Samuel Clarke,A Collection of the Lives of Ten Eminent Divines Famous in Their Generations,1662,book,2,EEBO-TCP/Samuel Clarke
 Samuel Clarke,A Collection of the Promises of Scripture,1895,book,,ArchiveLibrary/Authors/Samuel Clarke
@@ -3012,7 +3012,7 @@ Marcus Dods,"The Parables of Our Lord, Second Series",1885,book,,ArchiveLibrary/
 Jeffrey Dodson,Dodson Greek-English Lexicon of the New Testament,2010,book,2,Contributed/Jeffrey Dodson
 John Donne,Death's Duel,1632,book,,CCEL_Library/Authors/John Donne
 John Donne,Devotions upon Emergent Occasions,1624,book,,PublicDomainLibrary
-John Donne,John Donne's Sermon Preached at the Spital,,book,,CCEL_Library/Authors/John Donne
+John Donne,John Donne's Sermon Preached at the Spital,1661,book,,CCEL_Library/Authors/John Donne
 John Donne,Letters to Severall Persons of Honour,1910,book,,PublicDomainLibrary/Authors/John Donne
 John Donne,Paradoxes and Problemes,1923,book,,PublicDomainLibrary/Authors/John Donne
 John Donne,"Sermon Preached to the Lords upon Easter-day, at the Communion",1640,book,,CCEL_Library/Authors/John Donne
@@ -3153,7 +3153,7 @@ John Brown of Edinburgh,An Exposition of Our Lord's Intercessory Prayer,1866,com
 John Brown of Edinburgh,An Exposition of the Epistle of Paul the Apostle to the Galatians,1853,book,2,ArchiveLibrary
 John Brown of Edinburgh,An Exposition of the Epistle of the Apostle Paul to the Hebrews,1862,book,4,ArchiveLibrary
 John Brown of Edinburgh,Analytical Exposition of the Epistle of Paul the Apostle to the Romans,1857,commentary,3,ArchiveLibrary/Authors/John Brown of Edinburgh
-John Brown of Edinburgh,Christ,,book,2,PublicDomainLibrary
+John Brown of Edinburgh,Christ,1677,book,2,PublicDomainLibrary
 John Brown of Edinburgh,Discourses and Sayings of Our Lord Jesus Christ,1854,book,7,ArchiveLibrary
 John Brown of Edinburgh,Expository Discourses on the First Epistle of the Apostle Peter,1855,book,5,ArchiveLibrary
 John Brown of Edinburgh,The Resurrection of Life,1866,commentary,2,ArchiveLibrary/Authors/John Brown of Edinburgh
@@ -3177,8 +3177,8 @@ Jonathan Edwards,God Glorified in the Work of Redemption,1731,book,,EEBO-TCP/Jon
 Jonathan Edwards,"Misrepresentations Corrected, and Truth Vindicated",1752,book,,EEBO-TCP/Jonathan Edwards
 Jonathan Edwards,Religious Affections,1746,book,3,CCEL_Library
 Jonathan Edwards,Ruth's Resolution,1767,book,,EEBO-TCP/Jonathan Edwards
-Jonathan Edwards,Select Sermons,,book,2,CCEL_Library/Classics
-Jonathan Edwards,Select Sermons,,book,3,CCEL_Library
+Jonathan Edwards,Select Sermons,1829,book,2,CCEL_Library/Classics
+Jonathan Edwards,Select Sermons,1829,book,3,CCEL_Library
 Jonathan Edwards,"Sermons, on the Following Subjects",1780,book,,EEBO-TCP/Jonathan Edwards
 Jonathan Edwards,Sinners in the Hands of an Angry God. A Sermon,1741,book,,EEBO-TCP/Jonathan Edwards
 Jonathan Edwards,Some Thoughts Concerning the Present Revival of Religion in New-England,1742,book,,EEBO-TCP/Jonathan Edwards
@@ -3551,7 +3551,7 @@ Charles G. Finney,Power From On High,1871,book,,CCEL_Library/Authors/Charles G. 
 Charles G. Finney,Sermons on Gospel Themes,1876,book,2,CCEL_Library/Authors/Charles G. Finney
 Charles G. Finney,Sermons on Important Subjects,1836,book,,ArchiveLibrary/Authors/Charles G. Finney
 Charles G. Finney,Systematic Theology,1878,book,4,CCEL_Library/Classics
-Charles G. Finney,The Backslider in Heart,,book,,CCEL_Library/Authors/Charles G. Finney
+Charles G. Finney,The Backslider in Heart,1868,book,,CCEL_Library/Authors/Charles G. Finney
 Edward Fisher,Faith in Five Fundamentall Principles,1650,book,,EEBO-TCP/Edward Fisher
 Edward Fisher,Londons Gate to the Lords Table,1646,book,,EEBO-TCP/Edward Fisher
 Edward Fisher,Madruddyn Y Difinyddiaeth Diweddaraf,1651,book,,EEBO-TCP/Edward Fisher
@@ -3568,17 +3568,17 @@ John Flavel,A Saint Indeed,1668,book,,EEBO-TCP/John Flavel
 John Flavel,A Token for Mourners,1674,book,,EEBO-TCP/John Flavel
 John Flavel,An Exposition of the Assemblies Catechism,1688,catechism,,Creeds
 John Flavel,An Exposition of the Assemblies Catechism with Practical Inferences from Each,1692,book,,EEBO-TCP/John Flavel
-John Flavel,Christ Altogether Lovely,,book,,CCEL_Library
+John Flavel,Christ Altogether Lovely,1681,book,,CCEL_Library
 John Flavel,Divine Conduct,1678,book,,EEBO-TCP/John Flavel
 John Flavel,"Englands Duty Under the Present Gospel Liberty from Revel. III, Vers",1689,book,2,EEBO-TCP/John Flavel
 John Flavel,Fountain of Life Opened Up,1673,book,4,CCEL_Library
 John Flavel,Husbandry Spiritualized,1674,book,,EEBO-TCP/John Flavel
 John Flavel,Keeping the Heart,1801,book,,ArchiveLibrary
-John Flavel,Life of the late Rev. Mr. John Flavel,,book,,CCEL_Library
+John Flavel,Life of the late Rev. Mr. John Flavel,1820,book,,CCEL_Library
 John Flavel,Method of Grace in the Gospel Redemption,1681,book,4,CCEL_Library
 John Flavel,Navigation Spiritualiz'd,1698,book,,EEBO-TCP/John Flavel
 John Flavel,"Planelogia, a Succinct and Seasonable Discourse of the Occasions, Causes",1691,book,,EEBO-TCP/John Flavel
-John Flavel,Pneumatologia A Treatise of the Soul of Man,,book,3,CCEL_Library
+John Flavel,Pneumatologia A Treatise of the Soul of Man,1820,book,3,CCEL_Library
 John Flavel,Preparation for Sufferings,1681,book,,EEBO-TCP/John Flavel
 John Flavel,Sacramental Meditations upon Divers Select Places of Scripture,1679,book,,EEBO-TCP/John Flavel
 John Flavel,Saint Indeed or the Great Work of a Christian in Keeping the Heart in the Several Conditions of Life,1826,book,,CCEL_Library
@@ -3722,7 +3722,7 @@ Thomas Fuller,The Holy State and the Profane State,1841,book,2,ArchiveLibrary/Au
 John F. Funk,The Mennonite Church and Her Accusers,1878,book,,ArchiveLibrary/Authors/John F. Funk
 Guillaume de Félice,History of the Protestants of France,1853,book,3,PublicDomainLibrary/Authors/Guillaume de Félice
 François Fénelon,"Dialogues on Eloquence, tr. William Stevenson (1808)",1808,book,,ArchiveLibrary/Authors/François Fénelon
-François Fénelon,Maxims of the Saints,,book,,CCEL_Library/Authors/François Fénelon
+François Fénelon,Maxims of the Saints,1847,book,,CCEL_Library/Authors/François Fénelon
 François Fénelon,"Selections from the Writings of Fénelon, with a Memoir of His Life, by Mrs. Follen (1844)",1844,book,,ArchiveLibrary/Authors/François Fénelon
 François Fénelon,Spiritual Letters to Men,1880,book,,ArchiveLibrary/Authors/François Fénelon
 François Fénelon,Spiritual Letters to Women,1877,book,,ArchiveLibrary/Authors/François Fénelon
@@ -3731,10 +3731,10 @@ François Fénelon,"The Adventures of Telemachus, tr. John Hawkesworth (1847 edi
 François Fénelon,The Existence of God,1713,book,,CCEL_Library/Authors/François Fénelon
 François Fénelon,"Three Dialogues on Pulpit Eloquence, tr. Samuel J. Eales (1897)",1897,book,,ArchiveLibrary/Authors/François Fénelon
 François Fénelon,"Treatise on the Education of Daughters, tr. Thomas Frognall Dibdin (1805)",1805,book,,PublicDomainLibrary/Authors/François Fénelon
-Severian of Gabala,De incarnatione (pta0001.pta063.pta-lat1) (Greek),,book,,ChurchFathers/Severian of Gabala
-Severian of Gabala,In cosmogoniam homilia 4 (pta0001.pta060.pta-grc1) (Greek),,book,,ChurchFathers/Severian of Gabala
-Severian of Gabala,In cosmogoniam homilia 5 (pta0001.pta061.pta-grc1) (Greek),,book,,ChurchFathers/Severian of Gabala
-Severian of Gabala,In cosmogoniam homilia 6 (pta0001.pta062.pta-grc1) (Greek),,book,,ChurchFathers/Severian of Gabala
+Severian of Gabala,De incarnatione (pta0001.pta063.pta-lat1) (Greek),1827,book,,ChurchFathers/Severian of Gabala
+Severian of Gabala,In cosmogoniam homilia 4 (pta0001.pta060.pta-grc1) (Greek),1862,book,,ChurchFathers/Severian of Gabala
+Severian of Gabala,In cosmogoniam homilia 5 (pta0001.pta061.pta-grc1) (Greek),1862,book,,ChurchFathers/Severian of Gabala
+Severian of Gabala,In cosmogoniam homilia 6 (pta0001.pta062.pta-grc1) (Greek),1862,book,,ChurchFathers/Severian of Gabala
 Arno C. Gaebelein,"The Annotated Bible, Volume 1 (The Pentateuch)",1913,book,2,ArchiveLibrary/Authors/Arno C. Gaebelein
 Arno C. Gaebelein,"The Annotated Bible, Volume 2 (Joshua to Chronicles)",1915,book,2,ArchiveLibrary/Authors/Arno C. Gaebelein
 Arno C. Gaebelein,"The Annotated Bible, Volume 3",1916,book,,ArchiveLibrary/Authors/Arno C. Gaebelein
@@ -4098,7 +4098,7 @@ Thomas Guthrie,The Gospel in Ezekiel,1856,book,2,ArchiveLibrary/Authors/Thomas G
 William Guthrie,The Christian's Great Interest,1701,book,,EEBO-TCP/William Guthrie
 William Guthrie,The Heads of Some Sermons,1680,book,,EEBO-TCP/William Guthrie
 Jeanne Guyon,A Short Method of Prayer,1875,book,,PublicDomainLibrary
-Jeanne Guyon,Autobiography of Madame Guyon,,book,,CCEL_Library/Authors/Jeanne Guyon
+Jeanne Guyon,Autobiography of Madame Guyon,1880,book,,CCEL_Library/Authors/Jeanne Guyon
 Jeanne Guyon,Letters of Madam Guyon,1858,book,,PublicDomainLibrary
 Jeanne Guyon,Song of Songs of Solomon,1879,hymnal,,CCEL_Library/Authors/Jeanne Guyon
 Jeanne Guyon,Spiritual Torrents,1875,book,,CCEL_Library/Authors/Jeanne Guyon
@@ -4246,7 +4246,7 @@ Frances Ridley Havergal,Kept for the Master's Use,1895,book,,CCEL_Library/Author
 Frances Ridley Havergal,Letters by the Late Frances Ridley Havergal,1885,book,,ArchiveLibrary/Authors/Frances Ridley Havergal
 Frances Ridley Havergal,Little Pillows,1891,book,,ArchiveLibrary/Authors/Frances Ridley Havergal
 Frances Ridley Havergal,Loyal Responses,1883,book,,ArchiveLibrary/Authors/Frances Ridley Havergal
-Frances Ridley Havergal,Morning Bells,,book,,PublicDomainLibrary
+Frances Ridley Havergal,Morning Bells,1875,book,,PublicDomainLibrary
 Frances Ridley Havergal,My King and His Service,1895,book,2,ArchiveLibrary/Authors/Frances Ridley Havergal
 Frances Ridley Havergal,Swiss Letters and Alpine Poems,1882,book,,ArchiveLibrary/Authors/Frances Ridley Havergal
 Frances Ridley Havergal,The Ministry of Song,1879,book,,ArchiveLibrary/Authors/Frances Ridley Havergal
@@ -4302,7 +4302,7 @@ James Henry,Sketches of Moravian Life and Character,1859,book,,ArchiveLibrary/Au
 Matthew Henry,A Discourse Concerning Meekness and Quietness of Spirit,1699,book,,EEBO-TCP/Matthew Henry
 Matthew Henry,A Method for Prayer,1710,book,,ArchiveLibrary/Authors/Matthew Henry
 Matthew Henry,An Account of the Life and Death of Mr. Philip Henry,1698,book,,EEBO-TCP/Matthew Henry
-Matthew Henry,Commentary on the Whole Bible,,commentary,13,ArchiveLibrary
+Matthew Henry,Commentary on the Whole Bible,1834,commentary,13,ArchiveLibrary
 Matthew Henry,Commentary on the Whole Bible Volume I (Genesis to Deuteronomy),1706,commentary,9,CCEL_Library/Authors/Matthew Henry
 Matthew Henry,Commentary on the Whole Bible Volume II (Joshua to Esther),1706,commentary,11,CCEL_Library/Authors/Matthew Henry
 Matthew Henry,Commentary on the Whole Bible Volume III (Job to Song of Solomon),1706,commentary,11,CCEL_Library/Authors/Matthew Henry
@@ -4377,7 +4377,7 @@ Thomas Hill,The Schoole of Skil Containing Two Bookes,1599,book,,EEBO-TCP/Thomas
 Thomas Hill,The Trade of Truth Advanced,1642,book,,EEBO-TCP/Thomas Hill
 A. M. Hills,Holiness and Power for the Church and the Ministry,1897,book,2,ArchiveLibrary/Authors/A. M. Hills
 A. M. Hills,"Pentecost Rejected, and the Effect on the Churches",1902,book,,ArchiveLibrary/Authors/A. M. Hills
-Walter Hilton,The Scale (or Ladder) of Perfection,,book,,CCEL_Library/Authors/Walter Hilton
+Walter Hilton,The Scale (or Ladder) of Perfection,1908,book,,CCEL_Library/Authors/Walter Hilton
 Hippolytus,"Philosophumena, or The Refutation of All Heresies, Volume 1 (Legge 1921)",1921,book,,ChurchFathers/Hippolytus
 Hippolytus,"Philosophumena, or The Refutation of All Heresies, Volume 2 (Legge 1921)",1921,book,,ChurchFathers/Hippolytus
 Hippolytus,Refutatio Omnium Haeresium (= Philosophumena) (Greek),1916,book,2,ChurchFathers/Hippolytus
@@ -4564,7 +4564,7 @@ J. E. Hutton,A History of Moravian Missions,1922,book,2,ArchiveLibrary/Authors/J
 J. E. Hutton,A History of the Moravian Church,1909,book,2,PublicDomainLibrary/Authors/J. E. Hutton
 Andreas Hyperius,The True Tryall and Examination of a Mans Owne Selfe,1587,book,,EEBO-TCP/Andreas Hyperius
 Iamblichus,Life of Pythagoras,1818,book,,PublicDomainLibrary/Authors/Iamblichus
-Timothy II,"Works (Syriac, from manuscript)",,book,,ChurchFathers/Timothy II
+Timothy II,"Works (Syriac, from manuscript)",1300,book,,ChurchFathers/Timothy II
 Ishoyahb III,"Liber epistularum (Syriac, Duval 1904)",1904,book,,ChurchFathers/Ishoyahb III
 Cosmas Indicopleustes,"The Christian Topography of Cosmas, an Egyptian Monk (McCrindle 1897)",1897,book,2,ChurchFathers/Cosmas Indicopleustes
 William Ralph Inge,Christian Mysticism,1899,book,2,PublicDomainLibrary/Authors/William Ralph Inge
@@ -4692,10 +4692,10 @@ James Weldon Johnson,The Book of American Negro Spirituals,1925,hymnal,,ArchiveL
 John Johnson,"The Clergy-man's Vade-Mecum, Part I, the Canonical Codes of the Primitive and Universal Church, translated from the Greek (2nd ed., 1714)",1714,book,2,Denominations/Orthodox/Ecumenical Councils
 Samuel Johnson,Prayers and Meditations,1785,book,,ArchiveLibrary/Authors/Samuel Johnson
 Samuel Johnson,"Rasselas, Prince of Abyssinia",1889,book,,PublicDomainLibrary/Authors/Samuel Johnson
-Samuel Johnson,"The Works of Samuel Johnson, Volume 2 - The Rambler, Volume 1",,book,2,PublicDomainLibrary/Authors/Samuel Johnson
-Samuel Johnson,"The Works of Samuel Johnson, Volume 3 - The Rambler, Volume 2",,book,3,PublicDomainLibrary/Authors/Samuel Johnson
-Samuel Johnson,"The Works of Samuel Johnson, Volume 4 - The Adventurer and The Idler",,book,2,PublicDomainLibrary/Authors/Samuel Johnson
-Samuel Johnson,"The Works of Samuel Johnson, Volume 5 - Miscellaneous Pieces",,book,2,PublicDomainLibrary/Authors/Samuel Johnson
+Samuel Johnson,"The Works of Samuel Johnson, Volume 2 - The Rambler, Volume 1",1825,book,2,PublicDomainLibrary/Authors/Samuel Johnson
+Samuel Johnson,"The Works of Samuel Johnson, Volume 3 - The Rambler, Volume 2",1825,book,3,PublicDomainLibrary/Authors/Samuel Johnson
+Samuel Johnson,"The Works of Samuel Johnson, Volume 4 - The Adventurer and The Idler",1825,book,2,PublicDomainLibrary/Authors/Samuel Johnson
+Samuel Johnson,"The Works of Samuel Johnson, Volume 5 - Miscellaneous Pieces",1825,book,2,PublicDomainLibrary/Authors/Samuel Johnson
 Thomas Cary Johnson,Introduction to Christian Missions,1909,book,,ArchiveLibrary/Authors/Thomas Cary Johnson
 Thomas Cary Johnson,John Calvin and the Genevan Reformation,1900,book,,ArchiveLibrary/Authors/Thomas Cary Johnson
 Thomas Cary Johnson,The Life and Letters of Benjamin Morgan Palmer,1906,book,4,ArchiveLibrary/Authors/Thomas Cary Johnson
@@ -4747,14 +4747,14 @@ Pierre Jurieu,The Last Efforts of Afflicted Innocence,1682,book,,EEBO-TCP/Pierre
 Pierre Jurieu,The Pastoral Letters Directed to the Protestants in France,1689,book,3,EEBO-TCP/Pierre Jurieu
 Gustav Just,"Life of Luther (Concordia, 1903)",1903,book,,PublicDomainLibrary/Authors/Gustav Just
 Juvencus,"Evangeliorum libri quattuor (Latin, CSEL)",1891,book,,ChurchFathers/Juvencus
-Immanuel Kant,Fundamental Principles of the Metaphysic of Morals,,book,,PublicDomainLibrary/Authors/Immanuel Kant
+Immanuel Kant,Fundamental Principles of the Metaphysic of Morals,1873,book,,PublicDomainLibrary/Authors/Immanuel Kant
 Immanuel Kant,Kant's Critique of Judgement,1914,book,2,PublicDomainLibrary/Authors/Immanuel Kant
 Immanuel Kant,Perpetual Peace - A Philosophical Essay,1903,book,,PublicDomainLibrary/Authors/Immanuel Kant
 Immanuel Kant,Prolegomena to Any Future Metaphysics,1912,book,,PublicDomainLibrary/Authors/Immanuel Kant
 Immanuel Kant,Religion Within the Boundary of Pure Reason,1838,book,,ArchiveLibrary/Authors/Immanuel Kant
-Immanuel Kant,The Critique of Practical Reason,,book,,PublicDomainLibrary/Authors/Immanuel Kant
+Immanuel Kant,The Critique of Practical Reason,1879,book,,PublicDomainLibrary/Authors/Immanuel Kant
 Immanuel Kant,The Critique of Pure Reason,1855,book,3,PublicDomainLibrary/Authors/Immanuel Kant
-Immanuel Kant,The Metaphysical Elements of Ethics,,book,,PublicDomainLibrary/Authors/Immanuel Kant
+Immanuel Kant,The Metaphysical Elements of Ethics,1883,book,,PublicDomainLibrary/Authors/Immanuel Kant
 Daniel Kauffman,"Bible Doctrine, A Treatise on the Great Doctrines of the Bible",1914,book,3,ArchiveLibrary/Authors/Daniel Kauffman
 Daniel Kauffman,"Doctrines of the Bible, A Brief Discussion of the Teachings of God's Word",1929,book,2,ArchiveLibrary/Authors/Daniel Kauffman
 Daniel Kauffman,Manual of Bible Doctrines,1898,book,,ArchiveLibrary/Authors/Daniel Kauffman
@@ -4818,7 +4818,7 @@ Thomas a Kempis,"Of the Imitation of Christ, in Four Books (Rivingtons, new tran
 Thomas a Kempis,"Prayers and Meditations on the Life of Christ, tr. W. Duthoit (1904)",1904,book,,ArchiveLibrary/Authors/Thomas a Kempis
 Thomas a Kempis,"Sermons to the Novices Regular, tr. Vincent Scully (1907)",1907,book,,ArchiveLibrary/Authors/Thomas a Kempis
 Thomas a Kempis,"The Chronicle of the Canons Regular of Mount St. Agnes, tr. J. P. Arthur (1906)",1906,book,,PublicDomainLibrary/Authors/Thomas a Kempis
-Thomas a Kempis,The Imitation of Christ,,book,,PublicDomainLibrary
+Thomas a Kempis,The Imitation of Christ,1909,book,,PublicDomainLibrary
 Thomas a Kempis,"The Imitation of Christ, tr. Charles Bigg (second edition)",1900,book,,ArchiveLibrary/Authors/Thomas a Kempis
 Thomas a Kempis,"Vera Sapientia, or True Wisdom, tr. Mgr. Byrne (1904)",1904,book,,ArchiveLibrary/Authors/Thomas a Kempis
 Thomas Ken,Prayers for the Use of All Persons Who Come to the Baths for Cure,1692,book,,EEBO-TCP/Thomas Ken
@@ -4831,7 +4831,7 @@ John Ker,"The Day Dawn and the Rain, and Other Sermons",1869,book,2,ArchiveLibra
 William D. Kerswill,"The Old Testament Doctrine of Salvation; or, How Men Were Saved in Old Testament Times",1904,book,,ArchiveLibrary/Authors/William D. Kerswill
 Aleksei Khomiakov,The Orthodox Doctrine of the Church (1864),1864,book,,Denominations/Orthodox/Russian Orthodox Church
 Soren Kierkegaard,Selections from the Writings of Kierkegaard,1923,book,,CCEL_Library/Authors/Soren Kierkegaard
-Soren Kierkegaard,The Crowd is Untruth,,book,,CCEL_Library/Authors/Soren Kierkegaard
+Soren Kierkegaard,The Crowd is Untruth,1847,book,,CCEL_Library/Authors/Soren Kierkegaard
 William Kiffin,A Serious Answer to a Late Book Stiled,1692,book,,EEBO-TCP/William Kiffin
 William Kiffin,A Sober Discourse of Right to Church-communion,1681,book,,EEBO-TCP/William Kiffin
 Ernst Julius Kimmel,Monumenta fidei ecclesiae orientalis (1850),1850,confession,4,Denominations/Orthodox/Eastern Orthodox Church
@@ -4879,131 +4879,131 @@ John of Kronstadt,My Life in Christ (Goulaeff 1897),1897,book,3,Denominations/Or
 Friedrich Wilhelm Krummacher,Elijah the Tishbite,1869,book,2,ArchiveLibrary/Authors/Friedrich Wilhelm Krummacher
 Friedrich Wilhelm Krummacher,"Friedrich Wilhelm Krummacher, An Autobiography",1869,book,2,ArchiveLibrary/Authors/Friedrich Wilhelm Krummacher
 Friedrich Wilhelm Krummacher,"The Suffering Saviour; or, Meditations on the Passion of Our Lord Jesus Christ",1856,book,2,ArchiveLibrary/Authors/Friedrich Wilhelm Krummacher
-Joshua Kulp,English Explanation of Mishnah Arakhin (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Avodah Zarah (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Bava Batra (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Bava Kamma (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Bava Metzia (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Beitzah (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Bekhorot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Berakhot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Bikkurim (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Chagigah (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Challah (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Chullin (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Demai (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Eduyot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Eruvin (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Gittin (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Horayot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Kelim (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Keritot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Ketubot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Kiddushin (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Kilayim (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Kinnim (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Maaser Sheni (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Maasrot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Makhshirin (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Makkot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Megillah (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Meilah (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Menachot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Middot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Mikvaot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Moed Katan (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Nazir (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Nedarim (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Negaim (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Niddah (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Oholot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Oktzin (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Orlah (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Parah (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Peah (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Pesachim (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Rosh Hashanah (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Sanhedrin (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Shabbat (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Shekalim (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Sheviit (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Shevuot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Sotah (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Sukkah (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Taanit (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Tahorot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Tamid (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Temurah (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Terumot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Tevul Yom (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Yadayim (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Yevamot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Yoma (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Zavim (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Mishnah Zevachim (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,English Explanation of Pirkei Avot (Mishnah Yomit),,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Arakhin (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Avodah Zarah (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Bava Batra (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Bava Kamma (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Bava Metzia (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Beitzah (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Bekhorot (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Berakhot (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Bikkurim (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Chagigah (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Challah (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Chullin (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Demai (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Eduyot (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Eruvin (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Gittin (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Horayot (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Kelim (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Keritot (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Ketubot (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Kiddushin (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Kilayim (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Kinnim (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Maaser Sheni (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Maasrot (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Makhshirin (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Makkot (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Megillah (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Meilah (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Menachot (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Middot (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Mikvaot (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Moed Katan (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Nazir (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Nedarim (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Negaim (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Niddah (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Oholot (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Oktzin (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Orlah (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Parah (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Peah (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Pesachim (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Rosh Hashanah (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Sanhedrin (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Shabbat (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Shekalim (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Sheviit (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Shevuot (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Sotah (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Sukkah (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Ta'anit (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Tahorot (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Tamid (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Temurah (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Terumot (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Tevul Yom (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Yadayim (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Yevamot (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Yoma (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Zavim (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
-Joshua Kulp,"Mishnah Zevachim (English translation, Mishnah Yomit)",,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Arakhin (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Avodah Zarah (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Bava Batra (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Bava Kamma (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Bava Metzia (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Beitzah (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Bekhorot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Berakhot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Bikkurim (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Chagigah (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Challah (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Chullin (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Demai (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Eduyot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Eruvin (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Gittin (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Horayot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Kelim (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Keritot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Ketubot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Kiddushin (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Kilayim (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Kinnim (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Maaser Sheni (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Maasrot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Makhshirin (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Makkot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Megillah (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Meilah (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Menachot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Middot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Mikvaot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Moed Katan (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Nazir (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Nedarim (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Negaim (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Niddah (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Oholot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Oktzin (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Orlah (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Parah (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Peah (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Pesachim (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Rosh Hashanah (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Sanhedrin (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Shabbat (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Shekalim (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Sheviit (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Shevuot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Sotah (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Sukkah (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Taanit (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Tahorot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Tamid (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Temurah (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Terumot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Tevul Yom (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Yadayim (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Yevamot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Yoma (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Zavim (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Mishnah Zevachim (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,English Explanation of Pirkei Avot (Mishnah Yomit),1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Arakhin (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Avodah Zarah (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Bava Batra (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Bava Kamma (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Bava Metzia (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Beitzah (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Bekhorot (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Berakhot (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Bikkurim (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Chagigah (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Challah (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Chullin (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Demai (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Eduyot (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Eruvin (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Gittin (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Horayot (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Kelim (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Keritot (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Ketubot (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Kiddushin (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Kilayim (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Kinnim (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Maaser Sheni (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Maasrot (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Makhshirin (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Makkot (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Megillah (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Meilah (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Menachot (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Middot (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Mikvaot (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Moed Katan (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Nazir (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Nedarim (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Negaim (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Niddah (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Oholot (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Oktzin (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Orlah (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Parah (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Peah (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Pesachim (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Rosh Hashanah (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Sanhedrin (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Shabbat (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Shekalim (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Sheviit (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Shevuot (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Sotah (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Sukkah (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Ta'anit (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Tahorot (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Tamid (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Temurah (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Terumot (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Tevul Yom (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Yadayim (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Yevamot (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Yoma (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Zavim (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
+Joshua Kulp,"Mishnah Zevachim (English translation, Mishnah Yomit)",1997,book,,Contributed/Joshua Kulp
 Johann Heinrich Kurtz,"Church History, Volume 1",1888,book,3,ArchiveLibrary/Authors/Johann Heinrich Kurtz
 Johann Heinrich Kurtz,"Church History, Volume 2",1889,book,3,ArchiveLibrary/Authors/Johann Heinrich Kurtz
 Johann Heinrich Kurtz,"Church History, Volume 3",1893,book,3,PublicDomainLibrary/Authors/Johann Heinrich Kurtz
@@ -5382,7 +5382,7 @@ Martin Luther,Commentary on the Sermon on the Mount,1892,commentary,2,ArchiveLib
 Martin Luther,"Complete Commentary on the First Twenty-two Psalms, Volume I",1826,commentary,3,ArchiveLibrary/Authors/Martin Luther
 Martin Luther,"Complete Commentary on the First Twenty-two Psalms, Volume II",1826,commentary,2,ArchiveLibrary/Authors/Martin Luther
 Martin Luther,Concerning Christian Liberty,1896,book,,CCEL_Library
-Martin Luther,Concerning Christian Liberty,,book,,PublicDomainLibrary
+Martin Luther,Concerning Christian Liberty,1910,book,,PublicDomainLibrary
 Martin Luther,Conversations with Luther - Selections from Recently Published Sources of the Table Talk,1915,book,,ArchiveLibrary/Authors/Martin Luther
 Martin Luther,"Correspondence and Other Contemporary Letters, Volume I (1507-1521)",1913,book,3,ArchiveLibrary/Authors/Martin Luther
 Martin Luther,"Correspondence and Other Contemporary Letters, Volume II (1521-1530)",1918,book,3,ArchiveLibrary/Authors/Martin Luther
@@ -5395,18 +5395,18 @@ Martin Luther,First Principles of the Reformation or the Ninety-five Theses and 
 Martin Luther,Here After Ensueth a Propre Treatyse of Good Workes,1535,book,,EEBO-TCP/Martin Luther
 Martin Luther,"House Postil, Volume I - Sermons on the Gospels (Schulze and Gassmann, 1869)",1869,book,2,ArchiveLibrary/Authors/Martin Luther
 Martin Luther,"House Postil, Volume II - Sermons on the Gospels (Schulze and Gassmann, 1871)",1871,book,3,ArchiveLibrary/Authors/Martin Luther
-Martin Luther,Large Catechism,,creed,,CCEL_Library
+Martin Luther,Large Catechism,1921,creed,,CCEL_Library
 Martin Luther,"Luther's Primary Works, together with His Shorter and Larger Catechisms",1896,book,2,ArchiveLibrary/Authors/Martin Luther
 Martin Luther,Luthers Little Instruction Book The Small Catechism of Martin Luther,2002,creed,,CCEL_Library
 Martin Luther,"Martin Luther's Large Catechism, translated by Bente and Dau",1921,book,,PublicDomainLibrary
 Martin Luther,Ninety-five Theses (Latin),1915,creed,,CCEL_Library
-Martin Luther,Open Letter on Translating,,book,,CCEL_Library
+Martin Luther,Open Letter on Translating,1530,book,,CCEL_Library
 Martin Luther,Preface to the Letter of St. Paul to the Romans,1983,book,,CCEL_Library
 Martin Luther,Sermons on the Most Interesting Doctrines of the Gospel,1830,book,2,ArchiveLibrary/Authors/Martin Luther
 Martin Luther,Sermons on the Passion of Christ,1871,book,,ArchiveLibrary/Authors/Martin Luther
 Martin Luther,Smalcald Articles,1921,creed,,CCEL_Library
 Martin Luther,Special and Chosen Sermons of D. Martin Luther Collected Out of His Writings,1578,book,3,EEBO-TCP/Martin Luther
-Martin Luther,Table Talk,,book,2,CCEL_Library
+Martin Luther,Table Talk,1848,book,2,CCEL_Library
 Martin Luther,The Bondage of the Will,1823,book,3,ArchiveLibrary
 Martin Luther,The Bondage of the Will,1931,book,2,CCEL_Library/Classics
 Martin Luther,The Chiefe and Pryncypall Articles of the Christen Faythe to Holde Againste,1548,book,,EEBO-TCP/Martin Luther
@@ -5482,7 +5482,7 @@ George MacDonald,The Elect Lady,1888,book,,PublicDomainLibrary
 George MacDonald,The Flight of the Shadow,1891,book,,PublicDomainLibrary
 George MacDonald,The Hope of the Gospel,1892,book,,CCEL_Library/Authors/George MacDonald
 George MacDonald,The Light Princess,1864,book,,CCEL_Library/Authors/George MacDonald
-George MacDonald,The Light Princess and Other Fairy Stories,,book,,PublicDomainLibrary
+George MacDonald,The Light Princess and Other Fairy Stories,1867,book,,PublicDomainLibrary
 George MacDonald,The Marquis of Lossie,1877,book,2,PublicDomainLibrary
 George MacDonald,"The Poetical Works of George MacDonald, Volume 1",1893,book,,PublicDomainLibrary
 George MacDonald,"The Poetical Works of George MacDonald, Volume 2",1893,book,,PublicDomainLibrary
@@ -5530,21 +5530,21 @@ Alexander MacLaren,Christ's Musts and Other Sermons,1894,book,,ArchiveLibrary/Au
 Alexander MacLaren,Colossians and Philemon (The Expositor's Bible),1902,commentary,2,CCEL_Library/Expositors Bible
 Alexander MacLaren,"Expositions of Holy Scripture - Epistles of John, Jude and Revelation",1910,commentary,2,ArchiveLibrary/Authors/Alexander MacLaren
 Alexander MacLaren,"Expositions of Holy Scripture - Hebrews, James, Peter, Jude (Hebrews VII to XIII and the General Epistles)",1910,commentary,2,ArchiveLibrary/Authors/Alexander MacLaren
-Alexander MacLaren,Expositions of Holy Scripture Ephesians,,commentary,3,PublicDomainLibrary
-Alexander MacLaren,"Expositions of Holy Scripture Ezekiel, Daniel and the Minor Prophets; and Matthew",,commentary,3,CCEL_Library/Authors/Alexander MacLaren
-Alexander MacLaren,"Expositions of Holy Scripture Genesis, Exodus, Leviticus and Numbers",,commentary,3,CCEL_Library/Authors/Alexander MacLaren
-Alexander MacLaren,Expositions of Holy Scripture Isaiah and Jeremiah,,commentary,3,CCEL_Library/Authors/Alexander MacLaren
-Alexander MacLaren,Expositions of Holy Scripture Luke,,commentary,3,CCEL_Library/Authors/Alexander MacLaren
-Alexander MacLaren,Expositions of Holy Scripture Mark,,commentary,2,CCEL_Library/Authors/Alexander MacLaren
-Alexander MacLaren,Expositions of Holy Scripture Matthew IX to XVIII,,commentary,3,CCEL_Library/Authors/Alexander MacLaren
-Alexander MacLaren,Expositions of Holy Scripture Psalms,,commentary,3,CCEL_Library/Authors/Alexander MacLaren
-Alexander MacLaren,Expositions of Holy Scripture Romans and Corinthians,,commentary,3,CCEL_Library/Authors/Alexander MacLaren
-Alexander MacLaren,"Expositions of Holy Scripture Second Corinthians, Galatians, and Philippians",,commentary,3,CCEL_Library/Authors/Alexander MacLaren
-Alexander MacLaren,Expositions of Holy Scripture St John Ch. I to XIV,,commentary,3,CCEL_Library/Authors/Alexander MacLaren
-Alexander MacLaren,Expositions of Holy Scripture St John Chs. XV to XXI,,commentary,2,CCEL_Library/Authors/Alexander MacLaren
-Alexander MacLaren,Expositions of Holy Scripture The Acts,,commentary,3,CCEL_Library/Authors/Alexander MacLaren
-Alexander MacLaren,"Expositions of Holy Scripture: Deuteronomy, Joshua, Judges, Ruth",,commentary,3,CCEL_Library/Authors/Alexander MacLaren
-Alexander MacLaren,"Expositions of the Holy Scriptures Second Kings from Chap. VIII, and Chronicles",,commentary,3,CCEL_Library/Authors/Alexander MacLaren
+Alexander MacLaren,Expositions of Holy Scripture Ephesians,1909,commentary,3,PublicDomainLibrary
+Alexander MacLaren,"Expositions of Holy Scripture Ezekiel, Daniel and the Minor Prophets; and Matthew",1905,commentary,3,CCEL_Library/Authors/Alexander MacLaren
+Alexander MacLaren,"Expositions of Holy Scripture Genesis, Exodus, Leviticus and Numbers",1906,commentary,3,CCEL_Library/Authors/Alexander MacLaren
+Alexander MacLaren,Expositions of Holy Scripture Isaiah and Jeremiah,1905,commentary,3,CCEL_Library/Authors/Alexander MacLaren
+Alexander MacLaren,Expositions of Holy Scripture Luke,1909,commentary,3,CCEL_Library/Authors/Alexander MacLaren
+Alexander MacLaren,Expositions of Holy Scripture Mark,1906,commentary,2,CCEL_Library/Authors/Alexander MacLaren
+Alexander MacLaren,Expositions of Holy Scripture Matthew IX to XVIII,1905,commentary,3,CCEL_Library/Authors/Alexander MacLaren
+Alexander MacLaren,Expositions of Holy Scripture Psalms,1908,commentary,3,CCEL_Library/Authors/Alexander MacLaren
+Alexander MacLaren,Expositions of Holy Scripture Romans and Corinthians,1909,commentary,3,CCEL_Library/Authors/Alexander MacLaren
+Alexander MacLaren,"Expositions of Holy Scripture Second Corinthians, Galatians, and Philippians",1909,commentary,3,CCEL_Library/Authors/Alexander MacLaren
+Alexander MacLaren,Expositions of Holy Scripture St John Ch. I to XIV,1908,commentary,3,CCEL_Library/Authors/Alexander MacLaren
+Alexander MacLaren,Expositions of Holy Scripture St John Chs. XV to XXI,1908,commentary,2,CCEL_Library/Authors/Alexander MacLaren
+Alexander MacLaren,Expositions of Holy Scripture The Acts,1907,commentary,3,CCEL_Library/Authors/Alexander MacLaren
+Alexander MacLaren,"Expositions of Holy Scripture: Deuteronomy, Joshua, Judges, Ruth",1906,commentary,3,CCEL_Library/Authors/Alexander MacLaren
+Alexander MacLaren,"Expositions of the Holy Scriptures Second Kings from Chap. VIII, and Chronicles",1908,commentary,3,CCEL_Library/Authors/Alexander MacLaren
 Alexander MacLaren,Heart Breathings,1889,book,,ArchiveLibrary/Authors/Alexander MacLaren
 Alexander MacLaren,Last Sheaves,1900,book,,ArchiveLibrary/Authors/Alexander MacLaren
 Alexander MacLaren,Leaves from the Tree of Life,1895,book,,ArchiveLibrary/Authors/Alexander MacLaren
@@ -5879,7 +5879,7 @@ Matthew Mead,"The Young Man's Remembrancer, and Youth's Best Choice",1700,book,,
 Joseph Mede,"A Key to the Apocalypse, Discovered and Demonstarated from the Internal and Inserted",1833,book,,CCEL_Library/Authors/Joseph Mede
 J. P. Meille,"General Beckwith, His Life and Labours among the Waldenses of Piedmont",1873,book,,ArchiveLibrary/Authors/J. P. Meille
 Philipp Melanchthon,Apology of the Augsburg Confession,1921,book,2,CCEL_Library/Authors/Philipp Melanchthon
-Philipp Melanchthon,The Augsburg Confession,,book,,PublicDomainLibrary
+Philipp Melanchthon,The Augsburg Confession,1921,book,,PublicDomainLibrary
 Pius Melia,"The Origin, Persecutions and Doctrines of the Waldenses",1870,book,,ArchiveLibrary/Authors/Pius Melia
 James Melville,The Autobiography and Diary of Mr. James Melvill,1842,book,4,ArchiveLibrary/Authors/James Melville
 Samuel A. B. Mercer,The Ethiopic Liturgy (1915),1915,book,,Denominations/Orthodox/Ethiopian Orthodox Tewahedo Church
@@ -6189,7 +6189,7 @@ Andrew Murray,The Spirit-Filled Life,1896,book,,PublicDomainLibrary
 Andrew Murray,The Spiritual Life,1896,book,,ArchiveLibrary/Authors/Andrew Murray
 Andrew Murray,The State of the Church,1912,book,,ArchiveLibrary/Authors/Andrew Murray
 Andrew Murray,Thy Will Be Done,1900,book,,ArchiveLibrary/Authors/Andrew Murray
-Andrew Murray,True Vine Meditations for a Month on John 15 1-16,,commentary,,CCEL_Library
+Andrew Murray,True Vine Meditations for a Month on John 15 1-16,1898,commentary,,CCEL_Library
 Andrew Murray,Two Covenants,1899,book,,CCEL_Library
 Andrew Murray,Waiting On God!,1894,book,,CCEL_Library
 Andrew Murray,With Christ in the School of Prayer,1885,book,,CCEL_Library
@@ -6208,14 +6208,14 @@ George Müller,A Narrative of Some of the Lord's Dealings with George Müller. P
 George Müller,A Narrative of some of the Lord's Dealings with George Müller. Part 2,1841,book,,PublicDomainLibrary
 George Müller,A Narrative of some of the Lord's Dealings with George Müller. Part 3,1845,book,,PublicDomainLibrary
 George Müller,A Narrative of Some of the Lord's Dealings with George Müller. Part 4,1856,book,3,PublicDomainLibrary
-George Müller,"Answers to Prayer, from George Müller's Narratives",,book,,PublicDomainLibrary
+George Müller,"Answers to Prayer, from George Müller's Narratives",1897,book,,PublicDomainLibrary
 George Müller,Autobiography of George Müller,1905,book,4,ArchiveLibrary/Authors/George Müller
 George Müller,The Life of Trust,1861,book,2,PublicDomainLibrary
 Susannah Grace Müller,The Preaching Tours and Missionary Labours of George Müller,1883,book,,PublicDomainLibrary/Authors/Susannah Grace Müller
 Narsai,"Homiliae et carmina (Syriac, Mingana 1905)",1905,book,4,ChurchFathers/Narsai
 Narsai,"Homilies (Syriac, from manuscripts)",502,book,3,ChurchFathers/Narsai
 Narsai,The Liturgical Homilies of Narsai (Connolly 1909),1909,book,,ChurchFathers/Narsai
-Abraham of Nathpar,"On the Solitaries (Syriac, from manuscript)",,book,,ChurchFathers/Abraham of Nathpar
+Abraham of Nathpar,"On the Solitaries (Syriac, from manuscript)",575,book,,ChurchFathers/Abraham of Nathpar
 Orville J. Nave,Nave's Topical Bible,1897,book,3,CCEL_Library/Reference
 William Jones of Nayland,The Catholic Doctrine of a Trinity,1820,book,,ArchiveLibrary/Authors/William Jones of Nayland
 James Nayler,"A Collection of Sundry Books, Epistles and Papers Written by James Nayler",1829,book,3,ArchiveLibrary/Authors/James Nayler
@@ -6568,7 +6568,7 @@ John Owen,Poema,1654,book,,CCEL_Library
 John Owen,Practical Exposition upon Psalm CXXX,1668,book,3,CCEL_Library
 John Owen,Review of the Annotations of Hugo Grotius,1656,book,,CCEL_Library
 John Owen,Sacramental Discourses,1760,book,,CCEL_Library
-John Owen,Sermons of John Owen,,book,9,CCEL_Library
+John Owen,Sermons of John Owen,1851,book,9,CCEL_Library
 John Owen,Several Practical Cases of Conscience Resolved,1721,book,,CCEL_Library
 John Owen,"The Doctrine of the Saints Perseverance, Explained and Confirmed",1654,book,4,EEBO-TCP/John Owen
 John Owen,The Mortification of Sin,1721,book,,ArchiveLibrary
@@ -6658,7 +6658,7 @@ Joseph Parker,Tyne Chylde - My Life and Teaching,1886,book,2,ArchiveLibrary/Auth
 Matthew Parker,"Correspondence of Matthew Parker (Parker Society, 1853)",1853,book,2,ArchiveLibrary/Parker Society
 Giovanni da Parma,"The Lady Poverty - A XIII. Century Allegory, tr. Montgomery Carmichael (1901)",1901,book,,PublicDomainLibrary/Authors/Giovanni da Parma
 E. Wynne Parry,Cofiant a Phregethau y Diweddar Barch. David Charles Davies,1896,book,,ArchiveLibrary/Authors/E. Wynne Parry
-Blaise Pascal,Pensées,,book,,CCEL_Library/Classics
+Blaise Pascal,Pensées,1910,book,,CCEL_Library/Classics
 Blaise Pascal,The Provincial Letters,1851,book,,CCEL_Library/Authors/Blaise Pascal
 Blaise Pascal,"The Thoughts of Blaise Pascal, tr. C. Kegan Paul (1888)",1888,book,2,ArchiveLibrary/Authors/Blaise Pascal
 Blaise Pascal,"The Thoughts, Letters, and Opuscules, tr. O. W. Wight (1887)",1887,book,2,ArchiveLibrary/Authors/Blaise Pascal
@@ -6794,8 +6794,8 @@ James Pilkington,"The Works of James Pilkington (Parker Society, 1842)",1842,boo
 Juan Pérez de Pineda,Epistola Consolatoria,1871,book,,ArchiveLibrary/Authors/Juan Pérez de Pineda
 A. W. Pink,Antichrist,1923,book,2,CCEL_Library
 A. W. Pink,Divine Inspiration of the Bible,1917,book,,CCEL_Library
-A. W. Pink,Godhood of God,,book,,CCEL_Library
-A. W. Pink,Law and the Saint,,book,,CCEL_Library
+A. W. Pink,Godhood of God,1930,book,,CCEL_Library
+A. W. Pink,Law and the Saint,1923,book,,CCEL_Library
 A. W. Pink,Redeemer’s Return,1918,book,2,CCEL_Library
 A. W. Pink,Sovereignty of God,1918,book,,CCEL_Library
 A. W. Pink,Why Four Gospels,1921,book,,CCEL_Library
@@ -7184,7 +7184,7 @@ Dionysius of Rome,Against the Sabellians,1885,book,,ChurchFathers/Dionysius of R
 James Hardy Ropes,"A Critical and Exegetical Commentary on the Epistle of St. James (ICC, 1916)",1916,commentary,2,ArchiveLibrary/Authors/James Hardy Ropes
 Mrs. Henry Roscoe,"Vittoria Colonna, Her Life and Poems",1868,book,,ArchiveLibrary/Authors/Mrs. Henry Roscoe
 Frederick A. Ross,Slavery Ordained of God,1857,book,,ArchiveLibrary/Authors/Frederick A. Ross
-Christina Georgina Rossetti,Poems,,book,,PublicDomainLibrary
+Christina Georgina Rossetti,Poems,1906,book,,PublicDomainLibrary
 Christina Rossetti,Sing-Song - A Nursery Rhyme Book,1893,book,,PublicDomainLibrary
 Christina Rossetti,Verses,1893,book,,PublicDomainLibrary
 Francis Rous,Archaelogiae Atticae Libri Septem Seaven Sic Books of the Attick Antiquities,1654,book,2,EEBO-TCP/Francis Rous
@@ -7233,7 +7233,7 @@ Samuel Rutherford,Fourteen Communion Sermons,1876,book,2,ArchiveLibrary/Authors/
 Samuel Rutherford,Influences of the Life of Grace,1659,book,2,EEBO-TCP/Samuel Rutherford
 Samuel Rutherford,Joshua Redivivus,1664,book,3,EEBO-TCP/Samuel Rutherford
 Samuel Rutherford,Letters,1827,book,2,ArchiveLibrary
-Samuel Rutherford,Letters of Samuel Rutherford,,book,4,PublicDomainLibrary
+Samuel Rutherford,Letters of Samuel Rutherford,1891,book,4,PublicDomainLibrary
 Samuel Rutherford,"Lex, Rex The Law and the Prince",1644,book,3,EEBO-TCP/Samuel Rutherford
 Samuel Rutherford,Quaint Sermons of Samuel Rutherford,1885,book,2,ArchiveLibrary/Authors/Samuel Rutherford
 Samuel Rutherford,The Covenant of Life Opened,1655,book,2,EEBO-TCP/Samuel Rutherford
@@ -7279,7 +7279,7 @@ J. C. Ryle,The Cross,1851,book,,PublicDomainLibrary
 J. C. Ryle,The Lessons of English Church History,1903,book,,ArchiveLibrary/Authors/J. C. Ryle
 J. C. Ryle,"The Priest, the Puritan, and the Preacher",1856,book,,ArchiveLibrary/Authors/J. C. Ryle
 J. C. Ryle,The Sabbath,1863,book,,PublicDomainLibrary
-J. C. Ryle,Upper Room Being a Few Truths for the Times,,book,2,CCEL_Library
+J. C. Ryle,Upper Room Being a Few Truths for the Times,1888,book,2,CCEL_Library
 J. C. Ryle,What Good Will It Do,1872,book,,ArchiveLibrary/Authors/J. C. Ryle
 J. C. Ryle,What Is Your Hope,1856,book,,ArchiveLibrary/Authors/J. C. Ryle
 J. C. Ryle,What Time Is It,1854,book,,ArchiveLibrary/Authors/J. C. Ryle
@@ -7292,7 +7292,7 @@ Sahak,"The Armenian Canons of St. Sahak, Catholicos of Armenia (Conybeare 1898)"
 Church of Jesus Christ of Latter-day Saints,The Book of Doctrine and Covenants (1852),1852,book,2,Denominations/Other/Church of Jesus Christ of Latter-day Saints
 Church of Jesus Christ of Latter-day Saints,The Doctrine and Covenants (1908),1908,book,2,Denominations/Other/Church of Jesus Christ of Latter-day Saints
 Francis de Sales,A Selection from the Spiritual Letters (tr. H. L. Sidney Lear),1876,book,,ArchiveLibrary/Authors/Francis de Sales
-Francis de Sales,Introduction to the Devout Life,,book,,CCEL_Library/Authors/Francis de Sales
+Francis de Sales,Introduction to the Devout Life,1876,book,,CCEL_Library/Authors/Francis de Sales
 Francis de Sales,"Letters to Persons in Religion (Library of St. Francis de Sales, tr. H. B. Mackey)",1909,book,2,ArchiveLibrary/Authors/Francis de Sales
 Francis de Sales,"Letters to Persons in the World (Library of St. Francis de Sales, tr. H. B. Mackey)",1883,book,2,ArchiveLibrary/Authors/Francis de Sales
 Francis de Sales,Maxims and Counsels of St. Francis De Sales for Every Day of the Year,1884,book,,PublicDomainLibrary
@@ -7364,7 +7364,7 @@ Socrates Scholasticus,Ecclesiastical History,1886,book,2,ChurchFathers/Socrates 
 Socrates Scholasticus,Ecclesiastical history (Greek),1893,book,3,ChurchFathers/Socrates Scholasticus
 Arthur Schopenhauer,The Basis of Morality,1903,book,,PublicDomainLibrary/Authors/Arthur Schopenhauer
 Arthur Schopenhauer,The Essays of Arthur Schopenhauer - Counsels and Maxims,1890,book,,PublicDomainLibrary/Authors/Arthur Schopenhauer
-Arthur Schopenhauer,The Essays of Arthur Schopenhauer - On Human Nature,,book,,PublicDomainLibrary/Authors/Arthur Schopenhauer
+Arthur Schopenhauer,The Essays of Arthur Schopenhauer - On Human Nature,1897,book,,PublicDomainLibrary/Authors/Arthur Schopenhauer
 Arthur Schopenhauer,"The Essays of Arthur Schopenhauer - Religion, a Dialogue, Etc",1889,book,,PublicDomainLibrary/Authors/Arthur Schopenhauer
 Arthur Schopenhauer,The Essays of Arthur Schopenhauer - Studies in Pessimism,1890,book,,PublicDomainLibrary/Authors/Arthur Schopenhauer
 Arthur Schopenhauer,The Essays of Arthur Schopenhauer - The Wisdom of Life,1890,book,,PublicDomainLibrary/Authors/Arthur Schopenhauer
@@ -7763,7 +7763,7 @@ Charles Spurgeon,Christ in the Old Testament,1899,book,4,ArchiveLibrary/Authors/
 Charles Spurgeon,Come Ye Children,1897,book,,Contributed/Charles Spurgeon
 Charles Spurgeon,Commenting and Commentaries,1890,book,,CCEL_Library
 Charles Spurgeon,Eccentric Preachers,1879,book,,ArchiveLibrary/Authors/Charles Spurgeon
-Charles Spurgeon,Faiths Checkbook,,book,2,CCEL_Library
+Charles Spurgeon,Faiths Checkbook,1888,book,2,CCEL_Library
 Charles Spurgeon,Farm Sermons,1882,book,,ArchiveLibrary/Authors/Charles Spurgeon
 Charles Spurgeon,Feathers for Arrows,1870,book,,ArchiveLibrary/Authors/Charles Spurgeon
 Charles Spurgeon,First Healing and Then Service and Other Sermons,1891,book,2,ArchiveLibrary/Authors/Charles Spurgeon
@@ -7776,7 +7776,7 @@ Charles Spurgeon,John Ploughman's Pictures,1896,book,,ArchiveLibrary/Authors/Cha
 Charles Spurgeon,John Ploughman's Talk,1896,book,,ArchiveLibrary/Authors/Charles Spurgeon
 Charles Spurgeon,Lectures to My Students,1875,book,2,ArchiveLibrary
 Charles Spurgeon,Messages to the Multitude,1892,book,,ArchiveLibrary/Authors/Charles Spurgeon
-Charles Spurgeon,Morning and Evening Daily Readings,,book,5,CCEL_Library
+Charles Spurgeon,Morning and Evening Daily Readings,1865,book,5,CCEL_Library
 Charles Spurgeon,"My Sermon Notes, Volume 1 (Genesis to Proverbs)",1891,book,,ArchiveLibrary/Authors/Charles Spurgeon
 Charles Spurgeon,"My Sermon Notes, Volume 2 (Ecclesiastes to Malachi)",1891,book,,ArchiveLibrary/Authors/Charles Spurgeon
 Charles Spurgeon,"My Sermon Notes, Volume 3 (Matthew to Acts)",1891,book,,ArchiveLibrary/Authors/Charles Spurgeon
@@ -7789,7 +7789,7 @@ Charles Spurgeon,"Rev. C. H. Spurgeon's Missionary Sermon, at the Wesleyan Missi
 Charles Spurgeon,Second Series of Lectures to My Students,1877,book,,ArchiveLibrary/Authors/Charles Spurgeon
 Charles Spurgeon,Sermons in Candles,1891,book,,ArchiveLibrary/Authors/Charles Spurgeon
 Charles Spurgeon,Sermons on Our Lord's Parables,1904,book,4,ArchiveLibrary/Authors/Charles Spurgeon
-Charles Spurgeon,Sermons on Proverbs,,commentary,4,CCEL_Library
+Charles Spurgeon,Sermons on Proverbs,1856,commentary,4,CCEL_Library
 Charles Spurgeon,"Spurgeon's Fast-Day Sermon, Fast-Day Service Held at the Crystal Palace",1857,book,,ArchiveLibrary/Authors/Charles Spurgeon
 Charles Spurgeon,"Spurgeon's Gems, Being Brilliant Passages from the Discourses of the Rev. C. H. Spurgeon",1858,book,,ArchiveLibrary/Authors/Charles Spurgeon
 Charles Spurgeon,"Spurgeon's Gold, New Selections from the Works of C. H. Spurgeon",1888,book,,ArchiveLibrary/Authors/Charles Spurgeon
@@ -8081,7 +8081,7 @@ Ephraim the Syrian,Select Works of S. Ephrem the Syrian (Morris 1847),1847,book,
 Ephraim the Syrian,"The Repentance of Nineveh, a Metrical Homily on the Mission of Jonah (Burgess 1853)",1853,book,,ChurchFathers/Ephraim the Syrian
 Ephraim the Syrian,"Works (Syriac, Overbeck 1865)",1865,book,,ChurchFathers/Ephraim the Syrian
 Jean Taffin,Of the Markes of the Children of God and of Their Comforts in Afflictions,1590,book,,EEBO-TCP/Jean Taffin
-Anton of Tagrit,"On Divine Providence (Syriac, from manuscript)",,book,,ChurchFathers/Anton of Tagrit
+Anton of Tagrit,"On Divine Providence (Syriac, from manuscript)",750,book,,ChurchFathers/Anton of Tagrit
 Horace Talbert,The Sons of Allen Together with a Sketch of the Rise and Progress of,1906,book,,DocSouth
 Benjamin Tucker Tanner,An Apology for African Methodism,1867,book,2,DocSouth
 Benjamin Tucker Tanner,An Outline of Our History and Government for African Methodist Churchmen,1884,book,,ArchiveLibrary/Authors/Benjamin Tucker Tanner
@@ -8110,7 +8110,7 @@ James Barnett Taylor,"Biography of Elder Lott Cary, Late Missionary to Africa",1
 James Hudson Taylor,A Retrospect,1894,book,,PublicDomainLibrary
 James Hudson Taylor,"A Ribband of Blue, and Other Bible Studies",1899,book,,PublicDomainLibrary
 James Hudson Taylor,Separation and Service,1898,book,,PublicDomainLibrary
-James Hudson Taylor,Unfailing Springs,,book,,PublicDomainLibrary
+James Hudson Taylor,Unfailing Springs,1890,book,,PublicDomainLibrary
 James Hudson Taylor,Union and Communion,1893,book,,PublicDomainLibrary
 Jeremy Taylor,The Golden Grove - A Choice Manual,1855,book,,ArchiveLibrary/Authors/Jeremy Taylor
 Jeremy Taylor,The Rule and Exercises of Holy Dying,1651,book,,CCEL_Library/Classics
@@ -8270,7 +8270,7 @@ Leo Tolstoy,The Kreutzer Sonata and Other Stories,1890,book,,PublicDomainLibrary
 Leo Tolstoy,War and Peace,1922,book,6,PublicDomainLibrary/Authors/Leo Tolstoy
 Leo Tolstoy,What Is Art,1904,book,,PublicDomainLibrary/Authors/Leo Tolstoy
 Leo Tolstoy,What Is Religion and Other New Articles and Letters,1902,book,,ArchiveLibrary/Authors/Leo Tolstoy
-Leo Tolstoy,What Men Live By and Other Tales,,book,,PublicDomainLibrary
+Leo Tolstoy,What Men Live By and Other Tales,1906,book,,PublicDomainLibrary
 Leo Tolstoy,What to Do,1887,book,,PublicDomainLibrary/Authors/Leo Tolstoy
 Leo Tolstoy,Where Love is There God is Also,1887,book,,PublicDomainLibrary/Authors/Leo Tolstoy
 Augustus Toplady,Historic Proof of the Doctrinal Calvinism of the Church of England,1774,book,3,ArchiveLibrary
@@ -8695,7 +8695,7 @@ Various,"The Southern Presbyterian Review, Volumes 34 and 35 (1883-1884)",1883,b
 Various,"The Southern Presbyterian Review, Volumes 6 to 8 (1852-1856)",1852,book,8,ArchiveLibrary/Journals/Southern Presbyterian Review
 Various,"The Southern Presbyterian Review, Volumes 9 to 11 (1855-1858)",1855,book,8,ArchiveLibrary/Journals/Southern Presbyterian Review
 Henry Vaughan,"Poems of Henry Vaughan, Silurist, Volume I",1896,book,,ArchiveLibrary/Authors/Henry Vaughan
-Henry Vaughan,"Poems of Henry Vaughan, Silurist, Volume II",,book,,PublicDomainLibrary
+Henry Vaughan,"Poems of Henry Vaughan, Silurist, Volume II",1896,book,,PublicDomainLibrary
 Henry Vaughan,Silex Scintillans,1650,book,,EEBO-TCP/Henry Vaughan
 Henry C. Vedder,"Balthasar Hubmaier, the Leader of the Anabaptists",1905,book,,ArchiveLibrary/Authors/Henry C. Vedder
 Nikolaj Velimirovic,Christianity and War (1915),1915,book,,Denominations/Orthodox/Serbian Orthodox Church
@@ -9049,7 +9049,7 @@ George Whitefield,Free Grace Indeed! A Letter to the Reverend Mr. John Wesley,17
 George Whitefield,Letter to His Excellency Governour Wright,1768,book,,EEBO-TCP/George Whitefield
 George Whitefield,Nine Sermons upon the Following Subjects,1743,book,,EEBO-TCP/George Whitefield
 George Whitefield,"Observations on Some Fatal Mistakes, in a Book Lately Published, and Intitled",1763,book,,EEBO-TCP/George Whitefield
-George Whitefield,Selected Sermons of George Whitefield,,book,4,CCEL_Library
+George Whitefield,Selected Sermons of George Whitefield,1828,book,4,CCEL_Library
 George Whitefield,Sermons on Various Subjects,1740,book,2,EEBO-TCP/George Whitefield
 George Whitefield,"Some Remarks on a Late Pamphlet Intitled, the State of Religion in New-England",1743,book,,EEBO-TCP/George Whitefield
 George Whitefield,Some Remarks upon a Late Charge Against Enthusiasm,1745,book,,EEBO-TCP/George Whitefield
