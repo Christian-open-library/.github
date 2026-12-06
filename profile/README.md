@@ -48,7 +48,7 @@ https://mcp.christianopenlibrary.org/mcp
 
 Menu names change from time to time. If one is missing, look in your app's settings for "connectors" or "MCP". Each person has a fair-use daily limit. Fuller instructions: **[set it up](https://christianopenlibrary.org/setup.html)**.
 
-The connector's code is open: **[read the source](https://github.com/Christian-open-library/Connector)** and the **[security review](https://github.com/Christian-open-library/Connector/blob/main/docs/security-review.md)**. It keeps no copy of your conversations or documents. It doesn't log what you search for. It only reads public-domain and openly licensed books, apart from church documents shared by their owners' permission. Sign-in and search each involve an outside service: **[what happens to your question](https://christianopenlibrary.org/privacy.html)** lists everyone who sees it.
+The code that handles your questions is open: **[sign-in, logging and limits](https://github.com/Christian-open-library/Connector)** and the **[security review](https://github.com/Christian-open-library/Connector/blob/main/docs/security-review.md)**. It keeps no copy of your conversations or documents. It doesn't log what you search for. It only reads public-domain and openly licensed books, apart from church documents shared by their owners' permission. Sign-in and search each involve an outside service: **[what happens to your question](https://christianopenlibrary.org/privacy.html)** lists everyone who sees it.
 
 ## Download the books
 
@@ -119,7 +119,7 @@ Don't take the library on trust. This is how to check it.
 - **It is measured.** [How well it finds things](https://christianopenlibrary.org/accuracy.html) is tested on a fixed set of questions. The results are published, misses included.
 - **Corrections are public.** Errors that are found and fixed are listed in the [corrections log](https://christianopenlibrary.org/corrections.html).
 - **You can see where your question goes.** The connector keeps no copy of your conversations or documents and doesn't log what you search for. [What happens to your question](https://christianopenlibrary.org/privacy.html) names every party that sees it.
-- **Open code, reviewed with AI.** The [code is public](https://github.com/Christian-open-library/Connector), and so is its [security review](https://github.com/Christian-open-library/Connector/blob/main/docs/security-review.md). The review was carried out with Claude, Anthropic's AI. No outside firm has audited it.
+- **Open where it counts, reviewed with AI.** The [code that handles your questions](https://github.com/Christian-open-library/Connector) is public (sign-in, logging, limits and what is sent to outside services), and so is the [security review](https://github.com/Christian-open-library/Connector/blob/main/docs/security-review.md). The review was carried out with Claude, Anthropic's AI. No outside firm has audited it.
 - **Independent, no ads.** An independent library founded by Matt Miller. It has no ads, and no church or denomination directs or endorses it.
 
 ## Support the library
