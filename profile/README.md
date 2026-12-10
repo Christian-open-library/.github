@@ -23,6 +23,8 @@ The Christian Open Library is an independent library of Christian books and chur
 
 **On X: [@openlibraryall](https://x.com/openlibraryall)** for news of new books. Ask questions there too.
 
+**On Facebook: [Christian Open Library](https://www.facebook.com/christianopenlibrary/)** for the same daily posts.
+
 
 ## What's here
 
