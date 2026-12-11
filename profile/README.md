@@ -108,14 +108,13 @@ Breaking these rules ends your access. The library's copies are shared as they a
 - **[Suggest a book](https://github.com/Christian-open-library/.github/issues/new?template=suggest-a-book.yml)** you've found in a public-domain source.
 - **[Connector feedback](https://github.com/Christian-open-library/.github/issues/new?template=connector-feedback.yml):** tell us when the AI connector missed a book or quoted out of context. Each report becomes a test the connector has to pass. The form is public and needs a GitHub account; you can also write to **hello@christianopenlibrary.org**.
 - **[Corrections log](https://christianopenlibrary.org/corrections.html):** every error found and fixed, in the books, the connector or this page.
-- Members can add books directly by pull request, following the library's contributing guide.
 
-Only free-to-share texts are accepted:
+Only free-to-share texts are added:
 
 - public domain (generally published in the US before 1931);
 - Creative Commons licensed.
 
-Every addition is reviewed for copyright and duplicates before it goes in. If something slips through, the copyright concern form below gets it removed.
+Every suggestion is checked for copyright and duplicates before it goes in. Members don't add books themselves. If something slips through, the copyright concern form below gets it removed.
 
 ## How to check it
 
@@ -138,7 +137,7 @@ Don't take the library on trust. This is how to check it.
 
 The library and the AI connector are free for everyone and have no ads. Gifts pay for the server and the search service. They also pay for the work of finding, checking and adding books.
 
-**[Give by card](https://buymeacoffee.com/christianopenlibrary)** through Buy Me a Coffee (no account needed). Or give **[through GitHub Sponsors](https://github.com/sponsors/mattm4444)**, monthly or once. You can also send Bitcoin over Lightning to `mattm4444@strike.me`. The library is not yet a registered charity and has no fiscal sponsor. Gifts go to Matt Miller, its founder. They are not tax-deductible.
+**[Give by card](https://buymeacoffee.com/christianopenlibrary)** through Buy Me a Coffee (no account needed). Or give **[through GitHub Sponsors](https://github.com/sponsors/mattm4444)**, monthly or once. You can also send Bitcoin over Lightning to `mattm4444@strike.me`. The library is not yet a registered charity and has no fiscal sponsor. Gifts go to Miller Advisory LLC, Matt Miller's company, which runs the library. They are not tax-deductible.
 
 ## Credits
 
