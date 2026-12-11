@@ -50,6 +50,16 @@ https://mcp.christianopenlibrary.org/mcp
 
 Menu names change from time to time. If one is missing, look in your app's settings for "connectors" or "MCP". Each person has a fair-use daily limit. Fuller instructions: **[set it up](https://christianopenlibrary.org/setup.html)**.
 
+Then start a new chat and try one of these. Each answer links the printed page:
+
+```
+Search the Christian Open Library: what did J. C. Ryle say true holiness is? Quote him word for word and link the printed page.
+```
+
+```
+Use the Christian Open Library to check: did Chesterton really say "Christianity has not been tried and found wanting; it has been found difficult and not tried"?
+```
+
 Part of the connector's code is open: **[sign-in, logging and limits](https://github.com/Christian-open-library/Connector)** and the **[security review](https://github.com/Christian-open-library/Connector/blob/main/docs/security-review.md)**. It keeps no copy of your conversations or documents. It doesn't log what you search for. It only reads public-domain and openly licensed books, apart from church documents shared by their owners' permission. Sign-in and search each involve an outside service: **[what happens to your question](https://christianopenlibrary.org/privacy.html)** lists everyone who sees it.
 
 ## Download the books
