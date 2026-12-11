@@ -147,7 +147,7 @@ The library and the AI connector are free for everyone and have no ads. Gifts pa
 
 ## Copyright and security
 
-- **Copyright concern?** If you believe something in the library shouldn't be here, use the **[copyright concern form](https://github.com/Christian-open-library/.github/issues/new?template=copyright-concern.yml)**. We review it and remove the material promptly. You can also write to hello@christianopenlibrary.org.
+- **Copyright concern?** If you believe something in the library shouldn't be here, use the **[copyright concern form](https://github.com/Christian-open-library/.github/issues/new?template=copyright-concern.yml)**. In most cases we take it down while we check. You can also write to hello@christianopenlibrary.org. Formal notices under US copyright law go to our designated agent, listed on our [Copyright page](https://christianopenlibrary.org/copyright.html).
 - **Security:** the connector is read-only. It was put through a structured security review, carried out with Claude, Anthropic's AI. That was not an outside audit. Read the [security review](https://github.com/Christian-open-library/Connector/blob/main/docs/security-review.md). To report a problem privately, use **Report a vulnerability** on that page's repository.
 
 <p align="right"><sub><samp>// soli deo gloria</samp></sub></p>

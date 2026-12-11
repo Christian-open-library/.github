@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        We only want texts that are free to share. Tell us which work you mean and why, and we'll review it and remove it promptly if it shouldn't be here.
+        We only want texts that are free to share. Tell us which work you mean and why. In most cases we take it down while we check. Formal notices under US copyright law go to our designated agent: see https://christianopenlibrary.org/copyright.html
         **This form is public.** If you'd rather not identify yourself here, you can still describe the concern.
   - type: input
     id: work
