@@ -17,7 +17,7 @@ Christian books and historic records from the Church Fathers to the early 1900s.
 
 **No AI-written or AI-translated text.** Every book is the published work of a human author or translator, copied from the printed edition or a transcription of it.
 
-The Christian Open Library is an independent library of Christian books and church records. [Matt Miller](https://github.com/mattm4444), a pastor in the Presbyterian Church in America, founded it. It is not a ministry of any church, presbytery or denomination. None of them directs or endorses it. Write to us at **hello@christianopenlibrary.org**.
+The Christian Open Library is an independent library of Christian books and church records. [Matt Miller](https://github.com/mattm4444), a pastor in the Presbyterian Church in America, founded it. It is run by Miller Advisory LLC, a Mississippi company Matt owns; "we" and "us" here mean Miller Advisory LLC. It is not a ministry of any church, presbytery or denomination. None of them directs or endorses it. Write to us at **hello@christianopenlibrary.org**.
 
 **Website: [christianopenlibrary.org](https://christianopenlibrary.org)**. It has step-by-step setup for each AI app, how to check an answer and how to download the books.
 
