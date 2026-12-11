@@ -44,7 +44,7 @@ https://mcp.christianopenlibrary.org/mcp
 ```
 
 - **Claude:** open the library's page in [Claude's connector directory](https://claude.ai/directory/connectors/christian-open-library) and choose **Connect**. Or go to Settings → Connectors (Customize → Connectors on a computer) → **Add custom connector**, paste the address, then **Connect**.
-- **ChatGPT:** open the library's page in [ChatGPT's app directory](CHATGPT_URL) and choose **Connect**. Or, on a paid plan, go to Settings → Apps & Connectors → turn on Developer mode → **Create**, paste the address, choose OAuth.
+- **ChatGPT:** open the library's page in [ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b04d36830f88191950b1cfba6b19e55) and choose **Connect**. Or, on a paid plan, go to Settings → Apps & Connectors → turn on Developer mode → **Create**, paste the address, choose OAuth.
 - **Gemini:** Settings → Connected Apps → **Add a custom app**, paste the address.
 - **Grok:** grok.com/connectors → **New Connector** → **Custom**, paste the address.
 
