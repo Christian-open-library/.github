@@ -39,5 +39,5 @@ body:
     attributes:
       label: Terms
       options:
-        - label: "I've read [what members may do with the books](https://christianopenlibrary.org/download.html#reuse). Except as a book's own license allows, I won't pass on a copy of the collection, republish it, build an app, website or AI service on it, use it for AI training, or use it in anything paid (quoting it is fine)."
+        - label: "I've read [what members may do with the books](https://christianopenlibrary.org/download.html#reuse) and agree to the [terms of use](https://christianopenlibrary.org/terms.html). Except as a book's own license allows, I won't pass on a copy of the collection, republish it, build an app, website or AI service on it, use it for AI training, or use it in anything paid (quoting it is fine)."
           required: true
