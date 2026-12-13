@@ -31,13 +31,13 @@ The Christian Open Library is an independent library of Christian books and chur
 | Collection | What it holds | Access |
 |---|---|---|
 | **The Library** | 16,436 public-domain and Creative Commons works from antiquity to the early 1900s, in their original editions where possible. Theology, commentaries, sermons, journals, the records of more than 80 denominations, philosophy, poetry and fiction | Free, by invitation |
-| **AI connector** | Search the whole library by meaning from Claude, ChatGPT, Gemini, Grok and other AI apps with connectors. Word-for-word quotations with citations. Bible translations, dictionaries and a finder for which historic writers cited any verse | Free for anyone: sign in with your email or GitHub |
+| **AI connector** | Search the whole library by meaning from Claude, ChatGPT, Gemini, Grok and other AI apps with connectors. Word-for-word quotations with citations. Bible translations, dictionaries and a finder for which historic writers cited any verse | Free to use for your own study: sign in with your email or GitHub |
 
 **Browse every title:** [`catalog.csv`](https://github.com/Christian-open-library/.github/blob/main/catalog.csv) (author, title, year, type).
 
 ## Use the AI connector
 
-Free for anyone. No invitation needed. Add this address to your AI app. When it asks, sign in with Google, your email (you'll get a code) or GitHub:
+Free to use for your own study. No invitation needed. Add this address to your AI app. When it asks, sign in with Google, your email (you'll get a code) or GitHub:
 
 ```
 https://mcp.christianopenlibrary.org/mcp
@@ -112,7 +112,7 @@ Breaking these rules ends your access. The library's copies are shared as they a
 
 Only free-to-share texts are added:
 
-- public domain (generally published in the US before 1931);
+- public domain (generally published in the US more than 95 years ago);
 - Creative Commons licensed.
 
 Every suggestion is checked for copyright and duplicates before it goes in. Members don't add books themselves. If something slips through, the copyright concern form below gets it removed.
@@ -136,9 +136,9 @@ Don't take the library on trust. This is how to check it.
 
 ## Support the library
 
-The library and the AI connector are free for everyone and have no ads. Gifts pay for the server and the search service. They also pay for the work of finding, checking and adding books.
+The library and the AI connector are free to use for your own study and have no ads. Gifts pay for the server and the search service. They also pay for the work of finding, checking and adding books.
 
-Give **[monthly](https://buymeacoffee.com/christianopenlibrary/membership)** or **[once](https://buymeacoffee.com/christianopenlibrary)** through Buy Me a Coffee. No account needed. Or give **[through GitHub Sponsors](https://github.com/sponsors/Christian-open-library)**, monthly or once (you need a GitHub account). You can also send Bitcoin over Lightning to `mattm4444@strike.me`. The library is not yet a registered charity and has no fiscal sponsor. Gifts go to Miller Advisory LLC, Matt Miller's company, which runs the library. They are not tax-deductible.
+Give **[monthly](https://buymeacoffee.com/christianopenlibrary/membership)** or **[once](https://buymeacoffee.com/christianopenlibrary)** through Buy Me a Coffee. No account needed. Or give **[through GitHub Sponsors](https://github.com/sponsors/Christian-open-library)**, monthly or once (you need a GitHub account). You can also send Bitcoin over Lightning to `mattm4444@strike.me`. The library is not a charity and has no fiscal sponsor. Gifts go to Miller Advisory LLC, Matt Miller's company, which runs the library. They are not tax-deductible.
 
 ## Credits
 

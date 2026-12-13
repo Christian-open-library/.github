@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         The library accepts only free-to-share texts:
-        - books in the public domain (generally published in the US before 1931), in their original wording rather than modernized, abridged or newly translated editions;
+        - books in the public domain (generally published in the US more than 95 years ago), in their original wording rather than modernized, abridged or newly translated editions;
         - or texts that carry a Creative Commons license.
         Please search the [catalog](https://github.com/Christian-open-library/.github/blob/main/catalog.csv) first.
 
