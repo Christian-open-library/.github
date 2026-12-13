@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Every report helps. A missed book or a bad quote becomes a test question the connector must answer well before any later change goes live.
+        Every report helps. A missed book or a bad quote can become a test question the connector must answer well before later changes go live.
         **This form is public.** Never paste your connector link, and leave out anything private.
   - type: textarea
     id: asked

@@ -88,11 +88,11 @@ The books themselves are shared by invitation. **[Request access](https://github
 
 ⛔ **Never:** documents used by permission. A few present-day church documents are in the AI connector by their owners' permission. They are not in the downloads. Quote only what you need and credit the church body. Never copy or share one whole.
 
-**A tool for your church or ministry?** If your church or ministry is building a tool for its own people, like a sermon-preparation helper for its pastors, write to hello@christianopenlibrary.org. Say what the tool does and who will use it. We can give it its own link to the AI connector. The link works like adding the connector yourself. It has every tool and full passages, with the printed page where there is one. Nobody has to sign in, and one link serves your whole group. It must stay your own tool: don't sell it, open it to the public, or use it to copy the library or train an AI. The rules for documents used by permission still apply. Our email with the link is your written permission. We ask churches that can to give toward the library ([Support](https://christianopenlibrary.org/support.html)). A tool that is sold or open to the public needs a written license.
+**A tool for your church or ministry?** If your church or ministry is building a tool for its own people, like a sermon-preparation helper for its pastors, write to hello@christianopenlibrary.org. Say what the tool does and who will use it. We can give it its own link to the AI connector. The link works like adding the connector yourself, with full passages and the printed page where there is one. Nobody has to sign in, and one link serves your whole group. It must stay your own tool: don't sell it, open it to the public, or use it to copy the library or train an AI. The rules for documents used by permission still apply. Before we send a link, you reply that you agree to these rules and the [terms](https://christianopenlibrary.org/terms.html). The link runs under those terms. We may change or end it, with 30 days' notice where we can. We ask churches that can to give toward the library ([Support](https://christianopenlibrary.org/support.html)), but no gift is needed for a link. If a church gives, its link leaves out texts whose owners don't allow commercial use. Those are the Christian Classics Ethereal Library, Documenting the American South, the Perseus lexicon and documents used by permission. A tool that is sold or open to the public needs a written license.
 
 **Need more? Use the originals.** They are free at their own sources. Every file names where it was copied from. That might be EEBO-TCP, the Christian Classics Ethereal Library, Internet Archive or Project Gutenberg. Use them there on those sites' own terms.
 
-Free projects stop at 10 books. For more or for anything paid, write to hello@christianopenlibrary.org. Licenses are agreed case by case and never include texts from the Christian Classics Ethereal Library, the Perseus lexicon or documents used by permission.
+Free projects stop at 10 books. For more or for anything paid, write to hello@christianopenlibrary.org. Licenses are agreed case by case and never include texts from the Christian Classics Ethereal Library, Documenting the American South, the Perseus lexicon or documents used by permission.
 
 **Each book's own license.** These rules are the terms of membership, not a copyright claim. Every book's main file (the one without "Part" in its name) has a `license:` line, which its parts share. `catalog_full.csv` in the library lists every book's license and source:
 
@@ -100,13 +100,14 @@ Free projects stop at 10 books. For more or for anything paid, write to hello@ch
 - **Christian Classics Ethereal Library texts** (`source` on ccel.org): never sell them.
 - **The Intermediate Greek-English Lexicon** (`cc-by-nc-sa`, from Perseus): non-commercial use only; keep its license statement and offer any changes to Perseus.
 - **Project Gutenberg texts:** keep Gutenberg's license header.
+- **Documenting the American South texts** (`source` on docsouth.unc.edu): the University of North Carolina asks for its permission before any commercial use.
 
 Breaking these rules ends your access. The library's copies are shared as they are, with no warranty. The rules are also on the website: [christianopenlibrary.org/download.html#reuse](https://christianopenlibrary.org/download.html#reuse).
 
 ## Help the library grow
 
 - **[Suggest a book](https://github.com/Christian-open-library/.github/issues/new?template=suggest-a-book.yml)** you've found in a public-domain source.
-- **[Connector feedback](https://github.com/Christian-open-library/.github/issues/new?template=connector-feedback.yml):** tell us when the AI connector missed a book or quoted out of context. Each report becomes a test the connector has to pass. The form is public and needs a GitHub account; you can also write to **hello@christianopenlibrary.org**.
+- **[Connector feedback](https://github.com/Christian-open-library/.github/issues/new?template=connector-feedback.yml):** tell us when the AI connector missed a book or quoted out of context. A report can become a test the connector has to pass. The form is public and needs a GitHub account; you can also write to **hello@christianopenlibrary.org**.
 - **[Corrections log](https://christianopenlibrary.org/corrections.html):** every error found and fixed, in the books, the connector or this page.
 
 Only free-to-share texts are added:
@@ -125,7 +126,7 @@ Don't take the library on trust. This is how to check it.
 - **The AI app writes the answer.** The connector finds and quotes. Your AI app (Claude, ChatGPT, Gemini or Grok) reads the passages and writes the answer. It can summarize badly or quote from memory. Check a quotation against its source before you print or use it.
 - **It says when it has nothing.** When the library doesn't have a book or has nothing close to what was asked, the connector says so. It tells the AI not to fill the gap from memory. Each result is marked as an exact, close, partial or loose match.
 - **Scans are marked.** Every passage from a scanned book is marked as uncorrected OCR.
-- **Every book names its source.** Each file records where its text came from and its license. Only public-domain and openly licensed works are included.
+- **Every book names its source.** Each file records where its text came from and its license. Nearly all are public domain or openly licensed. A few present-day church documents are in the AI connector by their owners' permission.
 - **The library doesn't modernize.** It doesn't modernize, correct or abridge the texts it copies. Some sources had already edited their editions. Each file names its source, so you can see which edition you are reading.
 - **It is measured.** [How well it finds things](https://christianopenlibrary.org/accuracy.html) is tested on a fixed set of questions. The results are published, misses included.
 - **Corrections are public.** Errors that are found and fixed are listed in the [corrections log](https://christianopenlibrary.org/corrections.html).
