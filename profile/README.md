@@ -3,7 +3,7 @@
   <img alt="Christian Open Library" src="https://raw.githubusercontent.com/Christian-open-library/.github/main/profile/banner-light.png" width="100%">
 </picture>
 
-Christian books and historic records from the Church Fathers to the early 1900s. Free to search. An independent library of 11,621 works, nearly all public domain, including the records of more than 80 denominations, all in plain text. It holds:
+Christian books and historic records from the Church Fathers to the early 1900s. Free to search. An independent library of 16,436 works, nearly all public domain, including the records of more than 80 denominations, all in plain text. It holds:
 
 - **Theology and devotion:** the Church Fathers, the Reformers, the Puritans, Edwards, and historic creeds and confessions.
 - **Denominational records:** constitutions, books of order and discipline, digests, and General Assembly, convention and conference minutes up to 1930. They come from more than 80 Presbyterian, Baptist, Methodist, Holiness, Anglican, Lutheran, Catholic, Orthodox, Quaker and other church bodies. Ask polity, history and theology questions about your own denomination. Tell your AI app your church ("I'm in the PCA", "UMC", "LCMS"). It will search only the records of that body and the bodies it came from. Each result is labeled with its edition and year. These are historical editions, so a church's current rules may differ.
