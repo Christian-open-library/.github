@@ -138,7 +138,7 @@ Don't take the library on trust. This is how to check it.
 
 The library and the AI connector are free to use for your own study and have no ads. Gifts pay for the server and the search service. They also pay for the work of finding, checking and adding books.
 
-Give **[monthly](https://buymeacoffee.com/christianopenlibrary/membership)** or **[once](https://buymeacoffee.com/christianopenlibrary)** through Buy Me a Coffee. No account needed. Or give **[through GitHub Sponsors](https://github.com/sponsors/Christian-open-library)**, monthly or once (you need a GitHub account). You can also send Bitcoin over Lightning to `mattm4444@strike.me`. The library is not a charity and has no fiscal sponsor. Gifts go to the Christian Open Library, a trade name of Matt Miller's company, Miller Advisory LLC. They are not tax-deductible.
+Give **[monthly](https://buymeacoffee.com/christianopenlibrary/membership)** or **[once](https://buymeacoffee.com/christianopenlibrary)** through Buy Me a Coffee. No account needed. Or give **[through GitHub Sponsors](https://github.com/sponsors/Christian-open-library)**, monthly or once (you need a GitHub account). You can also send Bitcoin over Lightning to `mattm4444@strike.me`. The library is not a charity and has no fiscal sponsor. Gifts go to the Christian Open Library (Miller Advisory LLC). They are not tax-deductible.
 
 ## Credits
 
