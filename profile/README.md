@@ -19,7 +19,7 @@ Christian books and historic records from the Church Fathers to the early 1900s.
 
 The Christian Open Library is an independent library of Christian books and church records. [Matt Miller](https://github.com/mattm4444), a pastor, founded it. It is not a ministry of any church, presbytery or denomination. None of them directs or endorses it. Write to us at **hello@christianopenlibrary.org**.
 
-**Website: [christianopenlibrary.org](https://christianopenlibrary.org)**. It has step-by-step setup for each AI app, how to check an answer and how to download the books.
+**Website: [christianopenlibrary.org](https://christianopenlibrary.org)**. It has step-by-step setup for each AI app and how to check an answer.
 
 **On X: [@openlibraryall](https://x.com/openlibraryall)** for news of new books. Ask questions there too.
 
@@ -30,14 +30,14 @@ The Christian Open Library is an independent library of Christian books and chur
 
 | Collection | What it holds | Access |
 |---|---|---|
-| **The Library** | 23,317 public-domain and Creative Commons works from antiquity to the early 1900s, in their original editions where possible. Theology, commentaries, sermons, journals, the records of more than 80 denominations, philosophy, poetry and fiction | Free, by invitation |
+| **The Library** | 23,317 public-domain and Creative Commons works from antiquity to the early 1900s, in their original editions where possible. Theology, commentaries, sermons, journals, the records of more than 80 denominations, philosophy, poetry and fiction | Search it free with the AI connector |
 | **AI connector** | Search the whole library by meaning from Claude, ChatGPT, Gemini, Grok and other AI apps with connectors. Word-for-word quotations with citations. Bible translations, dictionaries and a finder for which historic writers cited any verse | Free to use for your own study: sign in with your email or GitHub |
 
 **Browse every title:** [`catalog.csv`](https://github.com/Christian-open-library/.github/blob/main/catalog.csv) (author, title, year, type).
 
 ## Use the AI connector
 
-Free to use for your own study. No invitation needed. Add this address to your AI app. When it asks, sign in with Google, your email (you'll get a code) or GitHub:
+Free to use for your own study. Add this address to your AI app. When it asks, sign in with Google, your email (you'll get a code) or GitHub:
 
 ```
 https://mcp.christianopenlibrary.org/mcp
@@ -62,11 +62,7 @@ Use the Christian Open Library to check: did Chesterton really say "Christianity
 
 Part of the connector's code is open: **[sign-in, logging and limits](https://github.com/Christian-open-library/Connector)** and the **[security review](https://github.com/Christian-open-library/Connector/blob/main/docs/security-review.md)**. It keeps no copy of your conversations or documents. It doesn't log what you search for. It only reads public-domain and openly licensed books, apart from church documents shared by their owners' permission. Sign-in and search each involve an outside service: **[what happens to your question](https://christianopenlibrary.org/privacy.html)** lists everyone who sees it.
 
-## Download the books
-
-The books themselves are shared by invitation. **[Request access](https://github.com/Christian-open-library/.github/issues/new?template=request-library-access.yml)** and accept the invitation email from GitHub. Then open the library and choose **Code → Download ZIP**. Or clone it with git.
-
-## What members may do with the books
+## What you may do with the books
 
 **You can use the books for yourself and in small free projects. You can't put them in apps, AI services or anything that makes money without a written license from us.** *Why? The collection took years to gather and check. Every AI search costs money. Some texts are here only by permission.*
 
@@ -83,10 +79,10 @@ The books themselves are shared by invitation. **[Request access](https://github
 - Apps, websites or AI services built on the collection or a large part of it (more than 10 books) without a written license from us.
 - Anything paid without a written license from us. That means anything sold or with subscriptions, paid upgrades, ads or sponsorship. Quoting is the exception (see above).
 - AI training or datasets for any purpose, your own included. No license covers this.
-- Copies of the collection: mirrors, public uploads and shared drives. Don't pass on your download or sign-in. Each person needs their own, in a church or class too.
+- Copies of the collection: mirrors, public uploads and shared drives. Don't pass on your copy or sign-in. Each person needs their own, in a church or class too.
 - The AI connector behind anything else, like another app, website, bot or service. A church or ministry tool can ask us for its own link instead (below). Never use the connector to copy texts out in bulk.
 
-⛔ **Never:** documents used by permission. A few present-day church documents are in the AI connector by their owners' permission. They are not in the downloads. Quote only what you need and credit the church body. Never copy or share one whole.
+⛔ **Never:** documents used by permission. A few present-day church documents are in the AI connector by their owners' permission. They are only in the AI connector. Quote only what you need and credit the church body. Never copy or share one whole.
 
 **A tool for your church or ministry?** If your church or ministry is building a tool for its own people, like a sermon-preparation helper for its pastors, write to hello@christianopenlibrary.org. Say what the tool does and who will use it. We can give it its own link to the AI connector. The link works like adding the connector yourself, with full passages and the printed page where there is one. Nobody has to sign in, and one link serves your whole group. It must stay your own tool: don't sell it, open it to the public, or use it to copy the library or train an AI. The rules for documents used by permission still apply. Before we send a link, you reply that you agree to these rules and the [terms](https://christianopenlibrary.org/terms.html). The link runs under those terms. We may change or end it, with 30 days' notice where we can. We ask churches that can to give toward the library ([Support](https://christianopenlibrary.org/support.html)), but no gift is needed for a link. If a church gives, its link leaves out texts whose owners don't allow commercial use. Those are the Christian Classics Ethereal Library, Documenting the American South, the Perseus lexicon and documents used by permission. A tool that is sold or open to the public needs a written license.
 
@@ -94,7 +90,7 @@ The books themselves are shared by invitation. **[Request access](https://github
 
 Free projects stop at 10 books. For more or for anything paid, write to hello@christianopenlibrary.org. Licenses are agreed case by case and never include texts from the Christian Classics Ethereal Library, Documenting the American South, the Perseus lexicon or documents used by permission.
 
-**Each book's own license.** These rules are the terms of membership, not a copyright claim. Every book's main file (the one without "Part" in its name) has a `license:` line, which its parts share. `catalog_full.csv` in the library lists every book's license and source:
+**Each book's own license.** These rules are conditions of use, not a copyright claim. Every book's main file (the one without "Part" in its name) has a `license:` line, which its parts share. `catalog_full.csv` in the library lists every book's license and source:
 
 - **`cc-by` and `cc-by-sa`:** may be shared as their license allows, whatever these rules say. Credit the source named in the file. Share `cc-by-sa` texts and your changes to them under the same license.
 - **Christian Classics Ethereal Library texts** (`source` on ccel.org): never sell them.
@@ -115,7 +111,7 @@ Only free-to-share texts are added:
 - public domain (generally published in the US more than 95 years ago);
 - Creative Commons licensed.
 
-Every suggestion is checked for copyright and duplicates before it goes in. Members don't add books themselves. If something slips through, the copyright concern form below gets it removed.
+Every suggestion is checked for copyright and duplicates before it goes in. Nobody adds books directly. If something slips through, the copyright concern form below gets it removed.
 
 ## How to check it
 
