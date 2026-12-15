@@ -64,7 +64,7 @@ Part of the connector's code is open: **[sign-in, logging and limits](https://gi
 
 ## What you may do with the books
 
-**You can use the books for yourself and in small free projects. You can't put them in apps, AI services or anything that makes money without a written license from us.** *Why? The collection took years to gather and check. Every AI search costs money. Some texts are here only by permission.*
+**You can use the books for yourself and in small free projects. You can't put them in apps, AI services or anything that makes money without a written license from us.** *Why? Every AI search costs money. Some texts are here only by permission.*
 
 ✅ **Yes, no need to ask:**
 
