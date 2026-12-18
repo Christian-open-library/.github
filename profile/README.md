@@ -5,15 +5,15 @@
 
 Christian books and historic records from the Church Fathers to the early 1900s. Free to search. An independent library of 31,846 works, nearly all public domain, including the records of more than 80 denominations, all in plain text. It holds:
 
-- **Theology and devotion:** the Church Fathers, the Reformers, the Puritans, Edwards, and historic creeds and confessions.
-- **Denominational records:** constitutions, books of order and discipline, digests, and General Assembly, convention and conference minutes up to 1930. They come from more than 80 Presbyterian, Baptist, Methodist, Holiness, Anglican, Lutheran, Catholic, Orthodox, Quaker and other church bodies. Ask polity, history and theology questions about your own denomination. Tell your AI app your church ("I'm in the PCA", "UMC", "LCMS"). It will search only the records of that body and the bodies it came from. Each result is labeled with its edition and year. These are historical editions, so a church's current rules may differ.
+- **Theology and devotion:** the Church Fathers and medieval writers such as Bernard, Aquinas and Thomas à Kempis. Catholic writers such as Teresa of Ávila, Francis de Sales and Newman. The Reformers, the Puritans and Edwards. The historic creeds, confessions and catechisms.
+- **Denominational records:** constitutions, books of order and discipline, digests, and General Assembly, convention and conference minutes up to 1930. They come from more than 80 Presbyterian, Baptist, Methodist, Holiness, Anglican, Lutheran, Catholic, Orthodox, Quaker and other church bodies. Ask polity, history and theology questions about your own denomination. Tell your AI app your church ("I'm in the PCA", "UMC", "LCMS", "Catholic"). It will search only the records of that body and the bodies it came from. Each result is labeled with its edition and year. These are historical editions, so a church's current rules may differ.
 - **Commentaries and original-language help:** verse-by-verse commentaries by Calvin, Matthew Henry, Gill, Poole, and Keil and Delitzsch on the Old Testament. Also Greek and Hebrew lexicons and grammars, the Expositor's Greek Testament, Trench's *Synonyms* and the Treasury of Scripture Knowledge.
 - **Sermons:** Spurgeon, Whitefield, M'Cheyne, Chalmers, and Simeon's 2,500 sermon outlines on the whole Bible.
 - **Journals:** the Princeton Review and its successors (1831–1929), with articles by Charles Hodge, the Alexanders, Warfield and Machen. Also the Danville Quarterly Review.
-- **Poetry and fiction:** Herbert, Milton, Donne, Rossetti, George MacDonald, Chesterton, Dostoevsky, and more.
+- **Poetry and fiction:** Dante, Herbert, Milton, Donne, Rossetti, George MacDonald, Chesterton, Dostoevsky, and more.
 - **Philosophy:** Plato, Aristotle, the Stoics, Descartes, Spinoza, Locke, Hume, Kant, Hegel, Nietzsche, Mill, William James, and more, in older translations.
 - **Classics and other traditions, for context:** Homer, Virgil, Thucydides, the Greek tragedians, Confucius, Lao Tzu, the Bhagavad-Gita, the Koran, and Maimonides.
-- **Reference:** Bible translations, classic Bible dictionaries, and The Fundamentals.
+- **Reference:** Bible translations including the Douay-Rheims and the Latin Vulgate, classic Bible dictionaries, the Catholic Encyclopedia and The Fundamentals.
 
 **No AI-written or AI-translated text.** Every book is the published work of a human author or translator, copied from the printed edition or a transcription of it.
 
