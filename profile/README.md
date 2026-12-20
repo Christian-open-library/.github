@@ -30,7 +30,7 @@ The Christian Open Library is an independent library of Christian books and chur
 
 | Collection | What it holds | Access |
 |---|---|---|
-| **The Library** | 31,934 public-domain and Creative Commons works from antiquity to the early 1900s, in their original editions where possible. Theology, commentaries, sermons, journals, the records of more than 80 denominations, philosophy, poetry and fiction | Search it free with the AI connector |
+| **The Library** | 31,967 public-domain and Creative Commons works from antiquity to the early 1900s, in their original editions where possible. Theology, commentaries, sermons, journals, the records of more than 80 denominations, philosophy, poetry and fiction | Search it free with the AI connector |
 | **AI connector** | Search the whole library by meaning from Claude, ChatGPT, Gemini, Grok and other AI apps with connectors. Word-for-word quotations with citations. Bible translations, dictionaries and a finder for which historic writers cited any verse | Free to use for your own study: sign in with your email or GitHub |
 
 **Browse every title:** [`catalog.csv`](https://github.com/Christian-open-library/.github/blob/main/catalog.csv) (author, title, year, type).
