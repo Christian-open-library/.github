@@ -3,7 +3,7 @@
   <img alt="Christian Open Library" src="https://raw.githubusercontent.com/Christian-open-library/.github/main/profile/banner-light.png" width="100%">
 </picture>
 
-Christian books and historic records from the Church Fathers to the early 1900s. Free to search. An independent library of 52,518 works, nearly all public domain, including the records of more than 80 denominations, all in plain text. It holds:
+Mostly Christian books and historic records from the Church Fathers to the early 1900s. Free to search. An independent library of 52,518 works, nearly all public domain, including the records of more than 80 denominations, all in plain text. It holds:
 
 - **Theology and devotion:** the Church Fathers and medieval writers such as Bernard, Aquinas and Thomas à Kempis. Catholic writers such as Teresa of Ávila, Francis de Sales and Newman. The Reformers, the Puritans and Edwards. The historic creeds, confessions and catechisms.
 - **Denominational records:** constitutions, books of order and discipline, digests, and General Assembly, convention and conference minutes up to 1930. They come from more than 80 Presbyterian, Baptist, Methodist, Holiness, Anglican, Lutheran, Catholic, Orthodox, Quaker and other church bodies. Ask polity, history and theology questions about your own denomination. Tell your AI app your church ("I'm in the PCA", "UMC", "LCMS", "Catholic"). It will search only the records of that body and the bodies it came from. Each result is labeled with its edition and year. These are historical editions, so a church's current rules may differ.
@@ -17,7 +17,7 @@ Christian books and historic records from the Church Fathers to the early 1900s.
 
 **No AI-written or AI-translated text.** Every book is the published work of a human author or translator, copied from the printed edition or a transcription of it.
 
-The Christian Open Library is an independent library of Christian books and church records. [Matt Miller](https://github.com/mattm4444), a pastor, founded it. It is not a ministry of any church, presbytery or denomination. None of them directs or endorses it. Write to us at **hello@christianopenlibrary.org**.
+The Christian Open Library is an independent library of mostly Christian books and church records. [Matt Miller](https://github.com/mattm4444), a pastor, founded it. It is not a ministry of any church, presbytery or denomination. None of them directs or endorses it. Write to us at **hello@christianopenlibrary.org**.
 
 **Website: [christianopenlibrary.org](https://christianopenlibrary.org)**. It has step-by-step setup for each AI app and how to check an answer.
 
