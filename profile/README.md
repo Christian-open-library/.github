@@ -60,7 +60,7 @@ Search the Christian Open Library: what did J. C. Ryle say true holiness is? Quo
 Use the Christian Open Library to check: did Chesterton really say "Christianity has not been tried and found wanting; it has been found difficult and not tried"?
 ```
 
-Part of the connector's code is open: **[sign-in, logging and limits](https://github.com/Christian-open-library/Connector)** and the **[security review](https://github.com/Christian-open-library/Connector/blob/main/docs/security-review.md)**. It keeps no copy of your conversations or documents. It doesn't log what you search for. It only reads public-domain and openly licensed books, apart from church documents shared by their owners' permission. Sign-in and search each involve an outside service: **[what happens to your question](https://christianopenlibrary.org/privacy.html)** lists everyone who sees it.
+Read the **[security reviews](https://christianopenlibrary.org/security.html)**. The connector keeps no copy of your conversations or documents. It doesn't log what you search for. It only reads public-domain and openly licensed books, apart from church documents shared by their owners' permission. Sign-in and search each involve an outside service: **[what happens to your question](https://christianopenlibrary.org/privacy.html)** lists everyone who sees it.
 
 ## What you may do with the books
 
@@ -127,7 +127,7 @@ Don't take the library on trust. This is how to check it.
 - **It is measured.** [How well it finds things](https://christianopenlibrary.org/accuracy.html) is tested on a fixed set of questions. The results are published, misses included.
 - **Corrections are public.** Errors that are found and fixed are listed in the [corrections log](https://christianopenlibrary.org/corrections.html).
 - **You can see where your question goes.** The connector keeps no copy of your conversations or documents and doesn't log what you search for. [What happens to your question](https://christianopenlibrary.org/privacy.html) names every party that sees it.
-- **Privacy code open, reviewed with AI.** The connector's [code for sign-in, logging, limits and what is sent to outside services](https://github.com/Christian-open-library/Connector) is public (the search code is not), and so is the [security review](https://github.com/Christian-open-library/Connector/blob/main/docs/security-review.md). The review was carried out with Claude, Anthropic's AI. No outside firm has audited it.
+- **Security reviewed with AI.** The [security reviews](https://christianopenlibrary.org/security.html) are public. They were carried out with Claude, Anthropic's AI. No outside firm has audited it.
 - **Independent, no ads.** An independent library founded by Matt Miller. It has no ads, and no church or denomination directs or endorses it.
 
 ## Support the library
@@ -145,6 +145,6 @@ Give **[monthly](https://buymeacoffee.com/christianopenlibrary/membership)** or 
 ## Copyright and security
 
 - **Copyright concern?** If you believe something in the library shouldn't be here, use the **[copyright concern form](https://github.com/Christian-open-library/.github/issues/new?template=copyright-concern.yml)**. In most cases we take it down while we check. You can also write to hello@christianopenlibrary.org. Formal notices under US copyright law go to our designated agent, listed on our [Copyright page](https://christianopenlibrary.org/copyright.html).
-- **Security:** the connector is read-only. It was put through a structured security review, carried out with Claude, Anthropic's AI. That was not an outside audit. Read the [security review](https://github.com/Christian-open-library/Connector/blob/main/docs/security-review.md). To report a problem privately, use **Report a vulnerability** on that page's repository.
+- **Security:** the connector is read-only. It was put through a structured security review, carried out with Claude, Anthropic's AI. That was not an outside audit. Read the [security reviews](https://christianopenlibrary.org/security.html). To report a problem privately, write to hello@christianopenlibrary.org.
 
 <p align="right"><sub><samp>// soli deo gloria</samp></sub></p>
