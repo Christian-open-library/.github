@@ -1,7 +1,7 @@
 # Security
 
-The AI connector's security review is kept with its code, where it is updated after every review:
-**[Connector security review](https://github.com/Christian-open-library/Connector/blob/main/docs/security-review.md)**.
+The AI connector's security reviews are on the library's website:
+**[Security reviews](https://christianopenlibrary.org/security.html)**.
 
 The connector only reads the library. It was put through a structured security review carried out with Claude,
 Anthropic's AI; no outside firm has audited it.
